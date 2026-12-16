@@ -75,7 +75,7 @@ button,input,select{font:inherit;color:inherit}
 
 /* Haut de page */
 .haut{padding:36px 0 56px}
-.haut .g{display:grid;gap:44px}
+.haut .g{display:grid;gap:60px}
 h1{font-size:clamp(31px,9.3vw,60px);margin-top:18px}
 .haut .s{font-size:19px;color:var(--gris);margin-top:20px;max-width:560px}
 .haut .s strong{color:var(--encre);font-weight:640}
@@ -92,15 +92,15 @@ h1{font-size:clamp(31px,9.3vw,60px);margin-top:18px}
 .ecran .barre .pl{margin-left:auto;font-size:12.5px;padding:4px 10px}
 .ecran .corps{padding:20px 18px 22px}
 .tri{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-.tri div{background:var(--papier);border-radius:12px;padding:12px}
-.tri b{display:block;font-stretch:118%;font-weight:760;font-size:24px;letter-spacing:-.02em;line-height:1.1}
+.tri div{background:var(--papier);border-radius:12px;padding:12px 10px}
+.tri b{display:block;white-space:nowrap;font-stretch:118%;font-weight:760;font-size:21px;letter-spacing:-.02em;line-height:1.1}
 .tri span{display:block;color:var(--gris);font-size:13.5px;line-height:1.25;margin-top:3px}
 .total{margin-top:20px}
 .total span{color:var(--gris);font-size:14.5px;font-weight:540}
 .total b{display:block;font-stretch:118%;font-weight:780;font-size:clamp(38px,10vw,56px);letter-spacing:-.03em;line-height:1.05;margin-top:2px}
 .etats{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .faux{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:18px;height:52px;border-radius:13px;background:var(--bleu);color:#fff;font-weight:660;font-size:16.5px}
-.colle{position:absolute;top:-16px;right:14px;transform:rotate(3deg);background:var(--surligneur);border-radius:10px;padding:8px 13px;font-stretch:118%;font-weight:760;font-size:15.5px;letter-spacing:-.01em;white-space:nowrap}
+.colle{position:absolute;top:-30px;right:14px;transform:rotate(3deg);background:var(--surligneur);border-radius:10px;padding:8px 13px;font-stretch:118%;font-weight:760;font-size:15.5px;letter-spacing:-.01em;white-space:nowrap}
 
 /* Bandeau de confiance */
 .conf{padding:22px 0;border-block:1px solid var(--ligne)}
@@ -300,6 +300,7 @@ footer .src{font-size:13.5px;line-height:1.5;max-width:760px}
   .deux{grid-template-columns:1fr 1fr}
   .tab{padding:14px 14px 16px}.tab b{font-size:16px}
   .ecran .corps{padding:24px 24px 26px}.ecran .barre{padding:15px 24px}
+  .tri div{padding:14px}.tri b{font-size:25px}
   .bord .m{display:table-cell}
 }
 @media (min-width:760px){
@@ -325,7 +326,7 @@ footer .src{font-size:13.5px;line-height:1.5;max-width:760px}
   .haut .g{grid-template-columns:1.08fr .92fr;gap:60px;align-items:center}
   h1{font-size:clamp(50px,5.15vw,64px)}
   .haut .s{font-size:21px}
-  .colle{top:-20px;right:-14px;font-size:17px;padding:10px 16px}
+  .colle{top:-38px;right:-14px;font-size:17px;padding:10px 16px}
   .demo .g{grid-template-columns:340px 1fr;gap:40px;align-items:start}
   .tabs{grid-template-columns:1fr;gap:10px}
   .tab{padding:18px 20px 20px}
@@ -389,7 +390,7 @@ footer .src{font-size:13.5px;line-height:1.5;max-width:760px}
         <div class="tri">
           <div><b class="num">312</b><span>pages lues</span></div>
           <div><b class="num">148</b><span>postes chiffrés</span></div>
-          <div><b class="num">12 sur 12</b><span>points conformes</span></div>
+          <div><b class="num">12/12</b><span>points conformes</span></div>
         </div>
         <div class="total"><span>Montant de votre soumission</span><b class="num">2&nbsp;184&nbsp;600&nbsp;$</b></div>
         <div class="etats">
@@ -599,7 +600,7 @@ footer .src{font-size:13.5px;line-height:1.5;max-width:760px}
 <section class="sec blanc" id="tarifs" data-gsq-view="tarifs">
   <div class="w">
     <p class="sur">Tarifs</p>
-    <h2>Un seul contrat gagné paie des années d'abonnement.</h2>
+    <h2>Un seul contrat gagné de plus, et l'abonnement est payé.</h2>
     <div class="prix">
       <div class="fo">
         <h3>Essentiel</h3>

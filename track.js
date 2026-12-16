@@ -288,21 +288,21 @@
 
   var FONT = 'Archivo,system-ui,sans-serif';
   var BANNER_CSS = '' +
-    '#gsq-consent{position:fixed;z-index:70;left:16px;bottom:16px;width:min(440px,calc(100vw - 32px));box-sizing:border-box;' +
-      'padding:18px 20px 16px;border-radius:14px;background:#FFFFFF;color:#0D1B3E;border:1px solid #DFE3EC;' +
-      'box-shadow:0 18px 40px -20px rgba(13,27,62,.35);font:400 15px/1.5 ' + FONT + '}' +
+    '#gsq-consent{position:fixed;z-index:70;left:16px;bottom:16px;width:min(350px,calc(100vw - 32px));box-sizing:border-box;' +
+      'padding:14px 16px 14px;border-radius:14px;background:#FFFFFF;color:#0D1B3E;border:1px solid #DFE3EC;' +
+      'box-shadow:0 18px 40px -20px rgba(13,27,62,.35);font:400 14.5px/1.45 ' + FONT + '}' +
     '#gsq-consent *{box-sizing:border-box}' +
     '#gsq-consent h2{margin:0 0 6px;font:760 18px/1.2 ' + FONT + ';font-stretch:118%;letter-spacing:-0.02em;color:#0D1B3E}' +
-    '#gsq-consent p{margin:0;color:#55607A}' +
+    '#gsq-consent p{margin:0;color:#55607A}#gsq-consent strong{color:#0D1B3E;font-weight:650}' +
     '#gsq-consent a{color:#1740D6;text-decoration:underline;text-underline-offset:2px}' +
-    '#gsq-consent .gsq-c-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}' +
-    '#gsq-consent button{min-height:44px;padding:0 14px;border-radius:10px;border:1.5px solid #1740D6;background:#1740D6;color:#FFFFFF;' +
-      'font:600 16px/1 ' + FONT + ';cursor:pointer}' +
+    '#gsq-consent .gsq-c-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}' +
+    '#gsq-consent button{min-height:40px;padding:0 14px;border-radius:10px;border:1.5px solid #1740D6;background:#1740D6;color:#FFFFFF;' +
+      'font:600 15px/1 ' + FONT + ';cursor:pointer}' +
     '#gsq-consent button:hover{background:#1236B8;border-color:#1236B8}' +
     '#gsq-consent button:focus-visible,#gsq-consent a:focus-visible{outline:3px solid #DDF247;outline-offset:2px}' +
     '#gsq-consent:focus{outline:none}' +
     '@media (max-width:759px){#gsq-consent{left:12px;right:12px;bottom:calc(76px + env(safe-area-inset-bottom,0px));width:auto;' +
-      'padding:14px 16px 12px;font-size:14px}#gsq-consent h2{font-size:17px}}' +
+      'padding:12px 14px 12px;font-size:14px}}' +
     '@media print{#gsq-consent{display:none}}';
 
   function setBannerHeight(px) {
@@ -329,11 +329,8 @@
     banner.setAttribute('aria-label', 'Témoins et mesure d’audience');
     banner.tabIndex = -1;
     banner.innerHTML =
-      '<h2>Mesure d’audience : c’est vous qui décidez</h2>' +
-      '<p>Avec votre accord, on retient un identifiant anonyme de visiteur dans votre navigateur pour mieux comprendre ' +
-      'l’usage de cette page. Si vous refusez : rien n’est enregistré dans votre navigateur, seulement un comptage anonyme des visites. ' +
-      'Aucun outil externe, données hébergées au Canada. ' +
-      '<a href="#confidentialite">Détails</a></p>' +
+      '<p><strong>Un témoin pour mesurer les visites ?</strong> Il relie vos visites entre elles, rien de plus. Aucune publicité. ' +
+      '<a href="confidentialite.html">Détails</a></p>' +
       '<div class="gsq-c-actions">' +
       '<button type="button" data-gsq-choix="' + REFUSE + '">Refuser</button>' +
       '<button type="button" data-gsq-choix="' + ACCEPT + '">Accepter</button>' +
