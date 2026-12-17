@@ -88,10 +88,11 @@ h1{font-size:clamp(28px,7.4vw,52px);margin:16px auto 0}
 .vsl video{width:100%;height:100%;object-fit:cover;background:var(--papier)}
 .vsl.muet video,.vsl.attente video{cursor:pointer}
 .vsl .son,.vsl .jouer,.vsl .fin{display:none}
-.vsl .son{position:absolute;top:12px;right:12px;align-items:center;gap:9px;border:0;cursor:pointer;background:var(--bleu);color:#fff;font-weight:680;font-size:15px;line-height:1;padding:11px 15px;border-radius:999px;box-shadow:0 10px 24px -10px rgba(23,64,214,.8)}
+.vsl .son{position:absolute;top:8px;right:8px;align-items:center;gap:7px;border:0;cursor:pointer;background:var(--bleu);color:#fff;font-weight:680;font-size:13.5px;line-height:1;padding:8px 12px;border-radius:999px;box-shadow:0 10px 24px -10px rgba(23,64,214,.8)}
 .vsl .son::after{content:"";position:absolute;inset:0;border-radius:999px;border:2px solid var(--bleu);animation:onde 1.8s ease-out infinite}
 @keyframes onde{from{opacity:.7;transform:scale(1)}to{opacity:0;transform:scale(1.22,1.5)}}
 .vsl .son svg,.vsl .jouer svg{width:20px;height:20px;flex:none;fill:#fff}
+.vsl .son svg{width:16px;height:16px}
 .vsl.muet .son{display:inline-flex}
 .vsl .jouer{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);align-items:center;gap:12px;border:0;cursor:pointer;background:var(--bleu);color:#fff;font-weight:700;font-size:18px;line-height:1;padding:18px 26px;border-radius:999px;white-space:nowrap;box-shadow:0 18px 40px -16px rgba(23,64,214,.85)}
 .vsl.attente .jouer{display:inline-flex}
@@ -278,7 +279,8 @@ footer .src{margin-top:16px}
   .deux{grid-template-columns:1fr 1fr}
   .ecran .corps{padding:24px 24px 26px}.ecran .barre{padding:15px 24px}
   .tri div{padding:14px}.tri b{font-size:25px}
-  .vsl .son{top:16px;right:16px;font-size:16px;padding:13px 18px}
+  .vsl .son{top:16px;right:16px;font-size:16px;padding:13px 18px;gap:9px}
+  .vsl .son svg{width:20px;height:20px}
   .vsl .jouer{font-size:20px;padding:20px 30px}
 }
 @media (min-width:760px){
@@ -735,7 +737,7 @@ footer .src{margin-top:16px}
     envoi.disabled=true; envoi.textContent='Envoi en cours';
     var p=window.gsqLead?window.gsqLead(d):Promise.reject(new Error('backend_absent'));
     p.then(function(){
-      e2.hidden=true; $('#merci').hidden=false; suivi('form_submit',{role:d.role,volume:d.volume});
+      e2.hidden=true; $('#merci').hidden=false; /* form_submit est émis par gsqLead */
     }).catch(function(err){
       envoi.disabled=false; envoi.textContent='Recevoir mon bilan gratuit';
       alerte.textContent='L\'envoi n\'a pas fonctionné. Réessayez dans un instant.'; alerte.style.display='block';
