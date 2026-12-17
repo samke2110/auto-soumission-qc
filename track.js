@@ -301,7 +301,7 @@
     '#gsq-consent button:hover{background:#1236B8;border-color:#1236B8}' +
     '#gsq-consent button:focus-visible,#gsq-consent a:focus-visible{outline:3px solid #DDF247;outline-offset:2px}' +
     '#gsq-consent:focus{outline:none}' +
-    '@media (max-width:759px){#gsq-consent{left:10px;right:10px;bottom:calc(10px + var(--gsq-bas,0px) + env(safe-area-inset-bottom,0px));width:auto;' +
+    '@media (max-width:759px),(max-height:520px){#gsq-consent{left:10px;right:10px;bottom:calc(10px + var(--gsq-bas,0px) + env(safe-area-inset-bottom,0px));width:auto;' +
       'padding:10px 12px;font-size:13.5px;line-height:1.35;display:flex;align-items:center;gap:10px}' +
       '#gsq-consent p{flex:1;min-width:0}#gsq-consent .gsq-c-long{display:none}' +
       '#gsq-consent .gsq-c-actions{margin-top:0;display:flex;gap:6px;flex:none}' +

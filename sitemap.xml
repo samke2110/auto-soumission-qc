@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://auto-soumission.ca/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <image:image><image:loc>https://auto-soumission.ca/assets/partage.jpg</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://auto-soumission.ca/assets/vsl-affiche.jpg</video:thumbnail_loc>
+      <video:title>Comment gagner plus de contrats publics en construction au Québec</video:title>
+      <video:description>En 58 secondes : le marché public de la construction au Québec en trois chiffres, et comment Auto-Soumission prépare vos soumissions avec vos prix.</video:description>
+      <video:content_loc>https://auto-soumission.ca/assets/vsl.mp4</video:content_loc>
+      <video:duration>58</video:duration>
+    </video:video>
+  </url>
+</urlset>

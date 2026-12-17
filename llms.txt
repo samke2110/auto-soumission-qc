@@ -1,0 +1,22 @@
+# Auto-Soumission QC
+
+> Auto-Soumission QC prépare les soumissions des entrepreneurs en construction du Québec aux appels d'offres publics publiés au SEAO. Des agents IA lisent le devis et les addendas, remplissent le bordereau avec les prix de l'entrepreneur et vérifient les documents exigés. L'entrepreneur vérifie et valide : rien n'est déposé sans son accord. Un service de Greetix, à Montréal.
+
+## L'essentiel
+
+- Pour qui : les entrepreneurs en construction du Québec qui soumissionnent aux appels d'offres publics (municipalités, ministère des Transports, réseau de la santé, centres de services scolaires).
+- Garantie : au moins 1 contrat gagné sur les 10 premières soumissions déposées dans les 12 premiers mois, sinon remboursement de la mise en route et des mensualités (forfaits Pro et Sur mesure).
+- Tarifs, en dollars canadiens, taxes en sus : Essentiel 390 $ par mois ; Pro 990 $ par mois ; Sur mesure, prix sur demande. Mise en route à partir de 2 500 $, une seule fois.
+- Premier pas : un bilan gratuit des soumissions publiques de l'entreprise sur 24 mois (contrats gagnés, contrats perdus de peu, concurrents les plus fréquents), envoyé par courriel sous 2 jours ouvrables.
+- Le marché, d'après les données ouvertes du SEAO (17 décembre 2024 au 16 décembre 2026) : plus de 13 milliards $ de contrats publics de construction par année au Québec ; moins de 500 entreprises en gagnent la moitié ; celles qui gagnent le plus déposent 6 fois plus de soumissions, sans meilleur taux de succès.
+
+## Pages
+
+- [Accueil](https://auto-soumission.ca/) : la vidéo de 58 secondes, le fonctionnement, la garantie, le calculateur, les tarifs, les questions fréquentes et la demande de bilan gratuit.
+- [Confidentialité](https://auto-soumission.ca/confidentialite.html) : les renseignements recueillis et leur usage.
+
+## Nous joindre
+
+- Sami Kessam, fondateur : sami@greetix.ai
+- LinkedIn : https://www.linkedin.com/in/sami-kessam
+- Greetix, 1188, rue Saint-Antoine Ouest, Montréal (Québec) H3C 1B4. Rencontres sur rendez-vous.
