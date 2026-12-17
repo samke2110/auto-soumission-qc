@@ -301,8 +301,11 @@
     '#gsq-consent button:hover{background:#1236B8;border-color:#1236B8}' +
     '#gsq-consent button:focus-visible,#gsq-consent a:focus-visible{outline:3px solid #DDF247;outline-offset:2px}' +
     '#gsq-consent:focus{outline:none}' +
-    '@media (max-width:759px){#gsq-consent{left:12px;right:12px;bottom:calc(76px + env(safe-area-inset-bottom,0px));width:auto;' +
-      'padding:12px 14px 12px;font-size:14px}}' +
+    '@media (max-width:759px){#gsq-consent{left:10px;right:10px;bottom:calc(10px + var(--gsq-bas,0px) + env(safe-area-inset-bottom,0px));width:auto;' +
+      'padding:10px 12px;font-size:13.5px;line-height:1.35;display:flex;align-items:center;gap:10px}' +
+      '#gsq-consent p{flex:1;min-width:0}#gsq-consent .gsq-c-long{display:none}' +
+      '#gsq-consent .gsq-c-actions{margin-top:0;display:flex;gap:6px;flex:none}' +
+      '#gsq-consent button{min-height:40px;padding:0 11px;font-size:14px}}' +
     '@media print{#gsq-consent{display:none}}';
 
   function setBannerHeight(px) {
@@ -329,7 +332,7 @@
     banner.setAttribute('aria-label', 'Témoins et mesure d’audience');
     banner.tabIndex = -1;
     banner.innerHTML =
-      '<p><strong>Un témoin pour mesurer les visites ?</strong> Il relie vos visites entre elles, rien de plus. Aucune publicité. ' +
+      '<p><strong>Un témoin pour mesurer les visites\u00a0?</strong> <span class="gsq-c-long">Il relie vos visites entre elles, rien de plus. </span>Aucune publicité. ' +
       '<a href="confidentialite.html">Détails</a></p>' +
       '<div class="gsq-c-actions">' +
       '<button type="button" data-gsq-choix="' + REFUSE + '">Refuser</button>' +

@@ -3,14 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Auto-Soumission QC | Soumissionnez en minutes, pas en jours</title>
-<meta name="description" content="Nos agents IA lisent l'appel d'offres, chiffrent votre bordereau avec vos propres prix et préparent le dossier complet. Vous validez. Un service de Greetix pour les entrepreneurs en construction du Québec.">
+<title>Auto-Soumission QC | Gagnez plus de contrats publics, avec la même équipe</title>
+<meta name="description" content="Nos agents IA préparent vos soumissions publiques en quelques minutes, avec vos propres prix. Vous validez. Garantie : au moins 1 contrat gagné sur vos 10 premières soumissions, ou on vous rembourse. Un service de Greetix pour les entrepreneurs en construction du Québec.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#F6F5F1">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_CA">
-<meta property="og:title" content="Auto-Soumission QC : soumissionnez en minutes, pas en jours">
-<meta property="og:description" content="Nos agents IA chiffrent votre bordereau avec vos propres prix et préparent le dossier complet. Vous validez.">
+<meta property="og:url" content="https://auto-soumission.ca/">
+<meta property="og:title" content="Auto-Soumission QC : gagnez plus de contrats publics, avec la même équipe">
+<meta property="og:description" content="Vos soumissions publiques prêtes en quelques minutes, avec vos propres prix. Au moins 1 contrat gagné sur vos 10 premières soumissions, ou on vous rembourse.">
+<meta property="og:image" content="https://auto-soumission.ca/assets/vsl-affiche.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%231740D6'/%3E%3Cpath d='M12 36 L24 11 L36 36' fill='none' stroke='%23fff' stroke-width='5.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Crect x='17' y='25.5' width='25' height='6.5' rx='3.25' fill='%23DDF247'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,47 +22,50 @@
   --bleu:#1740D6; --bleu-h:#1235B4; --encre:#0D1B3E; --surligneur:#DDF247; --papier:#F6F5F1; --blanc:#fff;
   --vert:#0B7A48; --vert-f:#E2F3EA; --ambre:#8A4B08; --ambre-f:#FFF0D2;
   --gris:#55607A; --ligne:#DFE3EC; --bord:#C6CCDA; --bleu-p:#E8EDFF;
-  --r:16px; --ombre:0 34px 70px -36px rgba(13,27,62,.34), 0 2px 6px rgba(13,27,62,.04);
+  --ombre:0 34px 70px -36px rgba(13,27,62,.34), 0 2px 6px rgba(13,27,62,.04);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:84px}
-body{margin:0;background:var(--papier);color:var(--encre);font:420 18px/1.55 Archivo,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--papier);color:var(--encre);font:420 18px/1.6 Archivo,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
 h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}
 ul,ol{padding:0;list-style:none}
-h1,h2,h3,.t{font-stretch:118%;font-weight:770;letter-spacing:-.026em;line-height:1.04;text-wrap:balance}
-h2{font-size:clamp(30px,4.5vw,50px)}
-h3{font-size:22px;letter-spacing:-.018em;line-height:1.15}
+h1,h2,h3,.t{font-stretch:118%;font-weight:770;letter-spacing:-.026em;line-height:1.06;text-wrap:balance}
+h2{font-size:clamp(29px,4.2vw,46px)}
+h3{font-size:22px;letter-spacing:-.018em;line-height:1.18}
 a{color:var(--bleu)}
-img,svg{display:block;max-width:100%}
+img,svg,video{display:block;max-width:100%}
 button,input,select{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--bleu);outline-offset:3px;border-radius:6px}
-.w{max-width:1200px;margin:0 auto;padding:0 20px}
-.g>*,.ch>*,.aa>*,.calc>*,.prix>*,.plus>*,.pans>*,.tabs>*,.deux>*{min-width:0}
-.sec{padding:64px 0}
+.w{max-width:1140px;margin:0 auto;padding:0 20px}
+.sec{padding:60px 0}
 .blanc{background:var(--blanc);border-block:1px solid var(--ligne)}
-.sur{color:var(--bleu);font-weight:650;font-size:15px;letter-spacing:.01em;margin-bottom:14px}
-.intro{color:var(--gris);font-size:19px;max-width:640px;margin-top:16px}
-.hl{display:inline-block;background:var(--surligneur);border-radius:.17em;padding:0 .15em;margin:0 -.07em}
+.sur{color:var(--bleu);font-weight:650;font-size:15.5px;letter-spacing:.01em;margin-bottom:14px}
+.intro{color:var(--gris);font-size:19px;max-width:660px;margin-top:16px}
+.hl{background:var(--surligneur);border-radius:.17em;padding:0 .15em;margin:0 -.07em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .num{font-variant-numeric:tabular-nums}
 .nw{white-space:nowrap}
+[hidden]{display:none!important}
 
 /* Boutons, pastilles */
-.b{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:14px;border:1.5px solid transparent;font-weight:660;font-size:17px;line-height:1;white-space:nowrap;text-decoration:none;cursor:pointer;transition:background .15s,border-color .15s,transform .15s}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:0 28px;border-radius:14px;border:1.5px solid transparent;font-weight:680;font-size:18px;line-height:1;white-space:nowrap;text-decoration:none;cursor:pointer;transition:background .15s,border-color .15s,transform .15s}
 .b:active{transform:translateY(1px)}
 .b1{background:var(--bleu);color:#fff}
 .b1:hover{background:var(--bleu-h)}
 .b2{background:var(--blanc);color:var(--encre);border-color:var(--bord)}
 .b2:hover{border-color:var(--encre)}
 .b svg{width:18px;height:18px;flex:none}
-.pl{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;font-size:14px;font-weight:620;line-height:1.2;white-space:nowrap}
+.pl{display:inline-flex;align-items:center;gap:7px;padding:6px 13px;border-radius:999px;font-size:14.5px;font-weight:620;line-height:1.25}
 .pl.bl{background:var(--bleu-p);color:var(--bleu)}
 .pl.ve{background:var(--vert-f);color:var(--vert)}
 .pl.am{background:var(--ambre-f);color:var(--ambre)}
 .pl.gr{background:var(--papier);color:var(--gris)}
 .ck{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.liste{display:grid;gap:12px}
+.liste li{display:flex;align-items:flex-start;gap:10px;font-size:17px;font-weight:520;line-height:1.4}
+.liste .ck{color:var(--vert);margin-top:3px}
 
 /* En-tête */
-.tete{position:sticky;top:0;z-index:40;background:rgba(246,245,241,.9);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent;transition:border-color .2s}
+.tete{position:sticky;top:0;z-index:40;background:rgba(246,245,241,.92);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent;transition:border-color .2s}
 .tete.fil{border-color:var(--ligne)}
 .tete .w{display:flex;align-items:center;gap:12px;height:64px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--encre);margin-right:auto}
@@ -72,26 +77,45 @@ button,input,select{font:inherit;color:inherit}
 .nav a{color:var(--encre);text-decoration:none;font-size:16px;font-weight:540}
 .nav a:hover{color:var(--bleu)}
 .tete .b{display:none;min-height:42px;padding:0 13px;font-size:14.5px;border-radius:12px}
-.haut .pl{white-space:normal;font-size:13px}
 .tete .b .lg{display:none}
 
-/* Haut de page */
-.haut{padding:36px 0 56px}
-.haut .g{display:grid;gap:60px}
-h1{font-size:clamp(31px,9.3vw,60px);margin-top:18px}
-.haut .s{font-size:19px;color:var(--gris);margin-top:20px;max-width:560px}
-.haut .s strong{color:var(--encre);font-weight:640}
-.acts{display:flex;flex-direction:column;gap:12px;margin-top:28px}
-.rass{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:24px;color:var(--gris);font-size:15.5px;font-weight:520}
-.rass li{display:flex;align-items:center;gap:7px;white-space:nowrap}
-.rass .ck{color:var(--vert)}
+/* Haut de page : la vidéo */
+.haut{padding:26px 0 52px;text-align:center}
+.haut .pl{font-size:14px}
+h1{font-size:clamp(28px,7.4vw,52px);margin:16px auto 0}
+.haut .s{font-size:19px;color:var(--gris);margin:18px auto 0;max-width:640px;text-wrap:balance}
+.vsl{position:relative;margin:26px auto 0;width:100%;max-width:980px;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:var(--papier);border:1px solid var(--ligne);box-shadow:var(--ombre)}
+.vsl video{width:100%;height:100%;object-fit:cover;background:var(--papier)}
+.vsl.muet video,.vsl.attente video{cursor:pointer}
+.vsl .son,.vsl .jouer,.vsl .fin{display:none}
+.vsl .son{position:absolute;top:12px;right:12px;align-items:center;gap:9px;border:0;cursor:pointer;background:var(--bleu);color:#fff;font-weight:680;font-size:15px;line-height:1;padding:11px 15px;border-radius:999px;box-shadow:0 10px 24px -10px rgba(23,64,214,.8)}
+.vsl .son::after{content:"";position:absolute;inset:0;border-radius:999px;border:2px solid var(--bleu);animation:onde 1.8s ease-out infinite}
+@keyframes onde{from{opacity:.7;transform:scale(1)}to{opacity:0;transform:scale(1.22,1.5)}}
+.vsl .son svg,.vsl .jouer svg{width:20px;height:20px;flex:none;fill:#fff}
+.vsl.muet .son{display:inline-flex}
+.vsl .jouer{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);align-items:center;gap:12px;border:0;cursor:pointer;background:var(--bleu);color:#fff;font-weight:700;font-size:18px;line-height:1;padding:18px 26px;border-radius:999px;white-space:nowrap;box-shadow:0 18px 40px -16px rgba(23,64,214,.85)}
+.vsl.attente .jouer{display:inline-flex}
+.vsl .fin{position:absolute;inset:0;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:20px;background:var(--papier)}
+.vsl.fin .fin{display:flex}
+.vsl .fin p{font-stretch:118%;font-weight:770;font-size:clamp(20px,3.4vw,34px);letter-spacing:-.02em;line-height:1.1;max-width:16em;text-wrap:balance}
+.vsl .fin button{background:none;border:0;color:var(--gris);font-size:15.5px;font-weight:560;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.acts{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:26px}
+.bil{max-width:600px;margin:16px auto 0;color:var(--gris);font-size:16px;line-height:1.5;text-wrap:pretty}
+.bil b{color:var(--encre);font-weight:660}
+.gar-l{display:inline-flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:4px 10px;margin-top:22px;background:var(--surligneur);border-radius:14px;padding:13px 18px;font-size:17px;font-weight:600;line-height:1.35;color:var(--encre);text-decoration:none;max-width:760px}
+.gar-l b{font-weight:760}
+.gar-l u{text-underline-offset:3px;font-weight:560}
+.texte{max-width:760px;margin:18px auto 0;text-align:left;color:var(--gris);font-size:15.5px}
+.texte summary{cursor:pointer;text-align:center;text-decoration:underline;text-underline-offset:3px;list-style:none}
+.texte summary::-webkit-details-marker{display:none}
+.texte p{margin-top:12px;background:var(--blanc);border:1px solid var(--ligne);border-radius:14px;padding:16px 18px;line-height:1.6}
 
 /* Écran du produit */
 .ecran{position:relative;background:var(--blanc);border:1px solid var(--ligne);border-radius:22px;box-shadow:var(--ombre)}
 .ecran .barre{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid var(--ligne);font-size:14.5px;font-weight:600}
 .ecran .barre svg{width:22px;height:22px;flex:none}
 .ecran .barre span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
-.ecran .barre .pl{margin-left:auto;font-size:12.5px;padding:4px 10px}
+.ecran .barre .pl{margin-left:auto;font-size:12.5px;padding:4px 10px;flex:none}
 .ecran .corps{padding:20px 18px 22px}
 .tri{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .tri div{background:var(--papier);border-radius:12px;padding:12px 10px}
@@ -99,89 +123,44 @@ h1{font-size:clamp(31px,9.3vw,60px);margin-top:18px}
 .tri span{display:block;color:var(--gris);font-size:13.5px;line-height:1.25;margin-top:3px}
 .total{margin-top:20px}
 .total span{color:var(--gris);font-size:14.5px;font-weight:540}
-.total b{display:block;font-stretch:118%;font-weight:780;font-size:clamp(38px,10vw,56px);letter-spacing:-.03em;line-height:1.05;margin-top:2px}
+.total b{display:block;font-stretch:118%;font-weight:780;font-size:clamp(36px,9.5vw,54px);letter-spacing:-.03em;line-height:1.05;margin-top:2px}
 .etats{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .faux{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:18px;height:52px;border-radius:13px;background:var(--bleu);color:#fff;font-weight:660;font-size:16.5px}
-.colle{position:absolute;top:-30px;right:14px;transform:rotate(3deg);background:var(--surligneur);border-radius:10px;padding:8px 13px;font-stretch:118%;font-weight:760;font-size:15.5px;letter-spacing:-.01em;white-space:nowrap}
+.colle{position:absolute;top:-34px;right:14px;transform:rotate(3deg);background:var(--surligneur);border-radius:10px;padding:8px 13px;font-stretch:118%;font-weight:760;font-size:15.5px;letter-spacing:-.01em;white-space:nowrap}
 
-/* Bandeau de confiance */
-.conf{padding:22px 0;border-block:1px solid var(--ligne)}
-.conf .w{display:flex;flex-direction:column;gap:10px}
-.conf b{font-size:14px;font-weight:650;color:var(--gris);white-space:nowrap}
-.conf ul{display:flex;flex-wrap:wrap;gap:6px 22px;font-weight:600;font-size:15.5px}
-.conf li{white-space:nowrap}
-
-/* Chiffres */
-.ch{display:grid;gap:14px;margin-top:36px}
+/* Le marché en trois chiffres */
+.ch{display:grid;gap:14px;margin-top:34px}
 .ch li{background:var(--blanc);border:1px solid var(--ligne);border-radius:20px;padding:26px 24px}
-.ch b{display:block;font-stretch:118%;font-weight:780;font-size:clamp(52px,13vw,76px);letter-spacing:-.035em;line-height:1}
-.ch p{margin-top:12px;font-size:18px;font-weight:540;line-height:1.35}
-.ch small{display:block;margin-top:10px;color:var(--gris);font-size:13.5px}
+.ch em{display:block;font-style:normal;color:var(--gris);font-size:16px;font-weight:620}
+.ch b{display:block;font-stretch:118%;font-weight:780;font-size:clamp(62px,15vw,80px);letter-spacing:-.04em;line-height:1;margin-top:2px;white-space:nowrap}
+.ch strong{display:block;font-stretch:118%;font-weight:760;font-size:23px;letter-spacing:-.02em;line-height:1.15;margin-top:6px}
+.brd{display:none}
+.ch p{margin-top:12px;font-size:17.5px;line-height:1.45}
+.src{margin-top:16px;color:var(--gris);font-size:14px;line-height:1.5;max-width:820px}
+.suite{margin-top:30px;font-size:clamp(20px,2.6vw,25px);font-weight:600;line-height:1.35;max-width:760px;text-wrap:pretty}
 
-/* Démo */
-.demo .g{display:grid;gap:22px;margin-top:32px}
-.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
-.tab{position:relative;overflow:hidden;text-align:left;background:var(--papier);border:1.5px solid transparent;border-radius:14px;padding:12px 10px 14px;cursor:pointer;transition:background .2s,border-color .2s}
-.tab em{font-style:normal;display:block;color:var(--gris);font-size:13px;font-weight:650}
-.tab b{display:block;font-size:14.5px;font-weight:660;line-height:1.2;margin-top:2px}
-.tab span{display:none}
-.tab.on{background:var(--blanc);border-color:var(--encre)}
-.tab.on em{color:var(--bleu)}
-.tab .bar{position:absolute;left:0;bottom:0;height:4px;width:0;background:var(--bleu)}
-.demo.go .tab.on .bar{animation:plein 6.5s linear forwards}
-.demo.halte .tab.on .bar{animation-play-state:paused}
-@keyframes plein{to{width:100%}}
-.leg{font-size:17px;color:var(--gris);min-height:3.1em}
-.pans{display:grid}
-.pan{grid-area:1/1;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
-.pan.on{opacity:1;visibility:visible}
-.pan .ecran{height:100%;box-shadow:var(--ombre)}
-.pan.on .r{animation:monte .5s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0)*90ms + 160ms)}
-@keyframes monte{from{opacity:0;transform:translateY(8px)}}
-.kv{display:grid;gap:0}
-.kv div{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid var(--ligne);font-size:15.5px}
-.kv div:last-child{border:0}
-.kv dt{color:var(--gris)}
-.kv dd{font-weight:640;text-align:right}
-.docs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
-.bord{width:100%;border-collapse:collapse;font-size:15px}
-.bord th{font-size:12.5px;font-weight:650;color:var(--gris);text-align:left;padding:0 8px 8px 0;white-space:nowrap}
-.bord td{padding:11px 8px 11px 0;border-top:1px solid var(--ligne);vertical-align:middle}
-.bord .d{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
-.bord td:first-child{font-weight:560;line-height:1.25}
-.bord td:last-child,.bord th:last-child{padding-right:0;text-align:right}
-.bord .m{display:none}
-.pied{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:14px;padding-top:14px;border-top:2px solid var(--encre);font-weight:640}
-.pied b{font-stretch:118%;font-weight:780;font-size:24px;letter-spacing:-.02em}
-.liste{display:grid;gap:10px}
-.liste li{display:flex;align-items:flex-start;gap:10px;font-size:15.5px;font-weight:540;line-height:1.3}
-.liste .ck{color:var(--vert);margin-top:1px}
-.entete{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
-.entete b{font-stretch:118%;font-weight:770;font-size:22px;letter-spacing:-.02em}
-.aval{display:grid;gap:8px;margin-top:16px}
-.aval div{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--papier);border-radius:12px;padding:11px 12px;font-size:15px;font-weight:560}
-.depot{display:flex;align-items:center;gap:10px;margin-top:14px;background:var(--vert-f);color:var(--vert);border-radius:13px;padding:14px;font-weight:640;font-size:15.5px;line-height:1.3}
-.pan.on .depot{animation:monte .5s cubic-bezier(.2,.7,.2,1) 1.9s both}
-.fic{margin-top:14px;color:var(--gris);font-size:13.5px}
+/* Comment ça marche */
+.com .g{display:grid;gap:56px;margin-top:36px;align-items:center}
+.pas{display:grid;gap:26px}
+.pas li{display:grid;grid-template-columns:46px 1fr;gap:16px;align-items:start}
+.pas li>b{width:46px;height:46px;border-radius:50%;background:var(--bleu);color:#fff;display:grid;place-items:center;font-stretch:118%;font-weight:770;font-size:20px}
+.pas h3{margin-top:6px}
+.pas p{margin-top:6px;color:var(--gris);font-size:17.5px;line-height:1.5}
 
-/* Avant, après */
-.aa{display:grid;gap:14px;margin-top:36px}
-.aa>div{border-radius:20px;padding:26px 24px;border:1px solid var(--ligne)}
-.aa .av{background:transparent}
-.aa .ap{background:var(--blanc);border-color:var(--encre)}
-.aa h3{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.aa h3 span{font-size:clamp(34px,8vw,46px);letter-spacing:-.03em}
-.aa .av h3 span{color:var(--gris);text-decoration:line-through;text-decoration-thickness:3px}
-.aa ul{display:grid;gap:12px;margin-top:20px}
-.aa li{display:flex;gap:10px;align-items:flex-start;line-height:1.35}
-.aa .av li{color:var(--gris)}
-.aa .av li::before{content:"";flex:none;width:10px;height:2.5px;background:var(--bord);margin-top:.68em;border-radius:2px}
-.aa .ap .ck{color:var(--vert);margin-top:3px}
+/* Garantie */
+.garb{background:var(--surligneur);border-radius:26px;padding:34px 22px;text-align:center}
+.garb .sur{color:var(--encre);text-transform:uppercase;letter-spacing:.08em;font-weight:760;font-size:15px}
+.garb h2{max-width:19em;margin:0 auto}
+.g3{display:grid;gap:12px;margin:30px auto 0;max-width:980px;text-align:left}
+.g3 li{background:var(--blanc);border-radius:16px;padding:18px 18px 20px;font-size:17.5px;font-weight:540;line-height:1.4}
+.g3 b{display:block;font-stretch:118%;font-weight:780;font-size:15px;letter-spacing:.02em;color:var(--bleu);margin-bottom:6px}
+.garb .petit{margin:20px auto 0;font-size:15.5px;max-width:640px}
+.garb .b{margin-top:24px}
 
 /* Calculateur */
-.calc{display:grid;gap:0;margin-top:36px;background:var(--blanc);border:1px solid var(--ligne);border-radius:24px;overflow:hidden;box-shadow:var(--ombre)}
+.calc{display:grid;gap:0;margin-top:34px;background:var(--blanc);border:1px solid var(--ligne);border-radius:24px;overflow:hidden;box-shadow:var(--ombre)}
 .calc .in{padding:26px 22px;display:grid;gap:26px}
-.champ label{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-weight:600;font-size:16.5px}
+.champ label{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-weight:600;font-size:17px}
 .champ output{font-stretch:118%;font-weight:770;font-size:24px;letter-spacing:-.02em;white-space:nowrap}
 input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:28px;background:transparent;margin:8px 0 0;cursor:pointer}
 input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:8px;background:linear-gradient(var(--bleu),var(--bleu)) 0/var(--p,50%) 100% no-repeat var(--ligne)}
@@ -190,79 +169,68 @@ input[type=range]::-moz-range-progress{height:8px;border-radius:8px;background:v
 input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;margin-top:-10px;border-radius:50%;background:var(--blanc);border:2.5px solid var(--bleu)}
 input[type=range]::-moz-range-thumb{width:23px;height:23px;border-radius:50%;background:var(--blanc);border:2.5px solid var(--bleu)}
 .calc .out{padding:28px 22px 26px;background:var(--bleu-p)}
-.calc .out>span{font-weight:620;font-size:16.5px}
-.calc .gros{font-stretch:118%;font-weight:780;font-size:clamp(46px,13vw,84px);letter-spacing:-.035em;line-height:1.02;margin-top:10px;white-space:nowrap}
+.calc .out>span{font-weight:620;font-size:17px}
+.calc .gros{font-stretch:118%;font-weight:780;font-size:clamp(40px,11.5vw,72px);letter-spacing:-.035em;line-height:1.02;margin-top:10px;white-space:nowrap}
 .calc .par{font-weight:640;font-size:18px;margin-top:8px}
 .calc .det{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
 .calc .det div{background:var(--blanc);border-radius:14px;padding:14px}
 .calc .det b{display:block;font-stretch:118%;font-weight:770;font-size:26px;letter-spacing:-.02em;line-height:1.1}
-.calc .det span{display:block;font-size:14px;color:var(--gris);line-height:1.25;margin-top:3px}
-.calc .hyp{font-size:14px;color:var(--gris);margin-top:16px;line-height:1.45}
+.calc .det span{display:block;font-size:14.5px;color:var(--gris);line-height:1.25;margin-top:3px}
+.calc .hyp{font-size:14.5px;color:var(--gris);margin-top:16px;line-height:1.45}
 .calc .b{width:100%;margin-top:18px}
 
-/* Bilan */
-.bil .g{display:grid;gap:32px;align-items:center}
-.bil .liste{margin-top:24px;gap:14px}
-.bil .liste li{font-size:17.5px}
-.bil .b{margin-top:28px}
-.bil .preuve{margin-top:18px;color:var(--gris);font-size:15px;max-width:520px}
-.fiche .tri{grid-template-columns:1fr 1fr}
-.fiche .tri b{font-size:30px}
-.rivaux{margin-top:16px}
-.rivaux p{font-size:13.5px;color:var(--gris);font-weight:600;margin-bottom:8px}
-.rivaux div{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-top:1px solid var(--ligne);font-size:15px}
-.rivaux div b{font-weight:640}
-
 /* Tarifs */
-.prix{display:grid;gap:14px;margin-top:36px}
+.prix{display:grid;gap:14px;margin-top:34px}
 .fo{position:relative;display:flex;flex-direction:column;background:var(--blanc);border:1px solid var(--ligne);border-radius:22px;padding:26px 22px}
 .fo.reco{border:2px solid var(--bleu)}
-.fo .reco-t{position:absolute;top:-13px;left:20px;background:var(--bleu);color:#fff;font-size:13px;font-weight:660;padding:4px 11px;border-radius:999px}
-.fo>p{color:var(--gris);font-size:16px;margin-top:8px;min-height:2.9em;line-height:1.4}
+.fo .reco-t{position:absolute;top:-13px;left:20px;background:var(--bleu);color:#fff;font-size:13.5px;font-weight:660;padding:4px 11px;border-radius:999px}
+.fo>p{color:var(--gris);font-size:16.5px;margin-top:8px;line-height:1.4}
 .fo .mt{display:flex;align-items:baseline;gap:8px;margin-top:16px}
 .fo .mt b{font-stretch:118%;font-weight:780;font-size:46px;letter-spacing:-.03em;line-height:1}
-.fo .mt span{color:var(--gris);font-size:16px}
-.fo .liste{margin:20px 0 24px}
-.fo .b{margin-top:auto;width:100%}
+.fo .mt b.pt{font-size:30px;line-height:46px;letter-spacing:-.02em}
+.fo .mt span{color:var(--gris);font-size:16.5px}
+.fo .liste{margin:20px 0 24px;gap:10px}
+.fo .liste li{font-size:16px}
+.fo .liste .gl{font-weight:660}
+.fo .b{margin-top:auto;width:100%;min-height:54px;font-size:16.5px;padding:8px 14px;white-space:normal;text-align:center;line-height:1.2}
 .plus{display:grid;gap:14px;margin-top:14px}
 .plus>div{background:var(--blanc);border:1px solid var(--ligne);border-radius:18px;padding:20px 22px}
-.plus h3{font-size:18px}
-.plus p{color:var(--gris);font-size:15.5px;margin-top:6px;line-height:1.45}
-.plus b.p{display:block;font-stretch:118%;font-weight:770;font-size:22px;margin-top:10px;letter-spacing:-.02em}
+.plus h3{font-size:19px}
+.plus p{color:var(--gris);font-size:16.5px;margin-top:6px;line-height:1.45}
 .plus .gar{background:var(--surligneur);border-color:transparent}
 .plus .gar p{color:var(--encre)}
-.note{margin-top:18px;color:var(--gris);font-size:14px}
+.plus .pio{background:var(--ambre-f);border-color:transparent}
+.plus .pio h3,.plus .pio p{color:var(--ambre)}
+.note{margin-top:18px;color:var(--gris);font-size:14.5px}
 
-/* Fondateur */
-.qui{display:grid;gap:24px;align-items:center;background:var(--blanc);border:1px solid var(--ligne);border-radius:24px;padding:28px 22px}
-.qui .av{width:84px;height:84px;border-radius:50%;background:var(--bleu);color:#fff;display:grid;place-items:center;font-stretch:118%;font-weight:770;font-size:30px;letter-spacing:-.02em;object-fit:cover}
-.qui blockquote{margin:0;font-size:clamp(20px,2.6vw,26px);font-weight:560;line-height:1.35;letter-spacing:-.01em;text-wrap:pretty}
-.qui .sig{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:20px}
-.qui .sig b{font-weight:680}
-.qui .sig span{color:var(--gris);font-size:16px}
-.gx{display:inline-block;width:112px;height:34px;background:var(--encre);-webkit-mask:url(assets/greetix-logo.png) center/contain no-repeat;mask:url(assets/greetix-logo.png) center/contain no-repeat}
-
-/* FAQ */
-.faq{max-width:820px;margin-top:32px;border-top:1px solid var(--ligne)}
+/* Questions */
+.faq{max-width:820px;margin-top:30px;border-top:1px solid var(--ligne)}
 .faq details{border-bottom:1px solid var(--ligne)}
-.faq summary{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;cursor:pointer;font-weight:640;font-size:18.5px;line-height:1.3;list-style:none}
+.faq summary{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;cursor:pointer;font-weight:640;font-size:19px;line-height:1.3;list-style:none}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary::after{content:"";flex:none;width:12px;height:12px;border-right:2.5px solid var(--bleu);border-bottom:2.5px solid var(--bleu);transform:rotate(45deg) translate(-3px,-3px);transition:transform .2s}
 .faq details[open] summary::after{transform:rotate(-135deg) translate(-3px,-3px)}
 .faq details p{color:var(--gris);padding:0 34px 22px 0;max-width:700px}
 
-/* Demande */
+/* Demande de bilan */
 .dem .g{display:grid;gap:30px}
-.dem .liste{margin-top:22px;gap:12px}
-.dem .liste li{font-size:17px}
+.dem .liste{margin-top:22px}
+.fic-t{color:var(--gris);font-size:16px;font-weight:600;margin-bottom:12px}
+.fiche .tri{grid-template-columns:1fr 1fr}
+.fiche .tri b{font-size:28px}
+.rivaux{margin-top:16px}
+.rivaux p{font-size:13.5px;color:var(--gris);font-weight:600;margin-bottom:8px}
+.rivaux div{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-top:1px solid var(--ligne);font-size:15px}
+.rivaux div b{font-weight:640}
 form{background:var(--blanc);border:1px solid var(--ligne);border-radius:24px;padding:26px 22px;box-shadow:var(--ombre)}
+form>div>h3{font-size:24px;margin-bottom:16px}
 .etape{display:flex;align-items:center;gap:10px;color:var(--gris);font-size:14.5px;font-weight:600;margin-bottom:18px}
 .etape i{flex:1;height:5px;border-radius:5px;background:var(--ligne);overflow:hidden}
 .etape i::after{content:"";display:block;height:100%;width:50%;background:var(--bleu);border-radius:5px;transition:width .3s}
 form.e2 .etape i::after{width:100%}
 .f{display:grid;gap:7px;margin-bottom:16px}
-.f label{font-weight:620;font-size:16px}
-.f label small{color:var(--gris);font-weight:480;font-size:14px}
+.f label{font-weight:620;font-size:16.5px}
+.f label small{color:var(--gris);font-weight:480;font-size:14.5px}
 .f input,.f select{width:100%;height:56px;border:1.5px solid var(--bord);border-radius:13px;background:var(--blanc);padding:0 16px;font-size:17px;-webkit-appearance:none;appearance:none}
 .f select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%230D1B3E' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;background-size:12px;padding-right:40px}
 .f input:focus,.f select:focus{outline:none;border-color:var(--bleu);box-shadow:0 0 0 4px var(--bleu-p)}
@@ -270,18 +238,23 @@ form.e2 .etape i::after{width:100%}
 .f.ko input,.f.ko select{border-color:#A32618}
 .f.ko .err{display:block}
 .deux{display:grid;gap:0 14px}
-.ok{display:flex;gap:10px;align-items:flex-start;font-size:15px;color:var(--gris);line-height:1.4;margin:4px 0 18px}
+.ok{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;color:var(--gris);line-height:1.4;margin:4px 0 18px}
 .ok input{width:22px;height:22px;flex:none;margin:0;accent-color:var(--bleu)}
 form .b{width:100%}
-form .sous{margin-top:14px;color:var(--gris);font-size:14px;text-align:center;line-height:1.45}
+form .sous{margin-top:14px;color:var(--gris);font-size:14.5px;text-align:center;line-height:1.45}
 form .ret{background:none;border:0;color:var(--gris);font-size:15px;font-weight:560;cursor:pointer;margin:12px auto 0;display:block;text-decoration:underline}
 .alerte{display:none;margin-top:14px;background:#FDECEA;color:#8A1F14;border-radius:12px;padding:12px 14px;font-size:15px;font-weight:540;line-height:1.4}
-.merci{text-align:left}
 .merci .rond{width:56px;height:56px;border-radius:50%;background:var(--vert-f);color:var(--vert);display:grid;place-items:center}
 .merci .rond .ck{width:28px;height:28px}
 .merci h3{font-size:28px;margin-top:18px}
 .merci p{color:var(--gris);margin-top:12px}
-[hidden]{display:none!important}
+.sami{display:grid;grid-template-columns:56px 1fr;gap:14px;align-items:center;margin-top:20px}
+.sami .av{width:56px;height:56px;border-radius:50%;background:var(--bleu);color:#fff;display:grid;place-items:center;font-stretch:118%;font-weight:770;font-size:20px}
+.sami p{font-size:16px;line-height:1.45;color:var(--gris)}
+.sami p b{color:var(--encre);font-weight:660}
+.pio-l{margin-top:16px;text-align:center}
+.pio-l .pl{text-wrap:balance}
+.gx{display:inline-block;width:112px;height:34px;background:var(--encre);-webkit-mask:url(assets/greetix-logo.png) center/contain no-repeat;mask:url(assets/greetix-logo.png) center/contain no-repeat}
 
 /* Pied */
 footer{padding:44px 0 110px;border-top:1px solid var(--ligne);color:var(--gris);font-size:15px}
@@ -289,37 +262,40 @@ footer .g{display:grid;gap:26px}
 footer .par{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px;color:var(--encre);font-weight:560}
 footer ul{display:flex;flex-wrap:wrap;gap:8px 22px}
 footer a,footer button{color:var(--gris);background:none;border:0;padding:0;font-size:15px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
-footer .src{font-size:13.5px;line-height:1.5;max-width:760px}
+footer .src{margin-top:16px}
 
 /* Barre mobile */
 .bas{position:fixed;left:0;right:0;bottom:0;z-index:35;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(246,245,241,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--ligne);transform:translateY(110%);transition:transform .25s}
 .bas.vu{transform:none}
-.bas .b{width:100%;min-height:52px}
+.bas .b{width:100%;min-height:54px}
 
-@media (min-width:400px){.tete .b{display:inline-flex}}
+.g>*,.ch>*,.calc>*,.prix>*,.plus>*,.deux>*,.g3>*{min-width:0}
+@media (min-width:380px){.tete .b{display:inline-flex}}
 @media (min-width:560px){
-  .acts{flex-direction:row}
   .tete .w{gap:20px;height:68px}.tete .b{min-height:44px;padding:0 16px;font-size:15px}
-  .logo svg{width:34px;height:34px}.logo b{font-size:18px}.haut .pl{font-size:14px}
+  .logo svg{width:34px;height:34px}.logo b{font-size:18px}
   .tete .b .lg{display:inline}.tete .b .ct{display:none}
   .deux{grid-template-columns:1fr 1fr}
-  .tab{padding:14px 14px 16px}.tab b{font-size:16px}
   .ecran .corps{padding:24px 24px 26px}.ecran .barre{padding:15px 24px}
   .tri div{padding:14px}.tri b{font-size:25px}
-  .bord .m{display:table-cell}
+  .vsl .son{top:16px;right:16px;font-size:16px;padding:13px 18px}
+  .vsl .jouer{font-size:20px;padding:20px 30px}
 }
 @media (min-width:760px){
   .w{padding:0 32px}
-  .sec{padding:96px 0}
+  .sec{padding:92px 0}
   .logo small{display:inline}
-  .conf .w{flex-direction:row;align-items:center;gap:26px}
+  .haut{padding:28px 0 72px}
+  .haut .s{font-size:21px;max-width:1010px}
+  .vsl{width:min(100%,980px,max(480px,calc((100vh - 480px)*16/9)));border-radius:22px}
   .ch{grid-template-columns:repeat(3,1fr)}
-  .aa{grid-template-columns:1fr 1fr}
+  .ch b{font-size:clamp(50px,6.6vw,80px)}
+  .calc .gros{font-size:clamp(44px,6vw,72px)}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .garb{padding:56px 44px}
   .calc{grid-template-columns:1fr 1fr}
   .calc .in{padding:36px 34px;align-content:center}.calc .out{padding:36px 34px}
-  .plus{grid-template-columns:repeat(3,1fr)}
-  .qui{grid-template-columns:auto 1fr;gap:34px;padding:40px 44px}
-  .qui .av{width:112px;height:112px;font-size:38px}
+  .plus{grid-template-columns:1fr 1fr}
   form{padding:34px 32px}
   footer{padding-bottom:56px}
   footer .g{grid-template-columns:1fr auto;align-items:start}
@@ -327,20 +303,11 @@ footer .src{font-size:13.5px;line-height:1.5;max-width:760px}
 }
 @media (min-width:1000px){
   .nav{display:flex}
-  .haut{padding:56px 0 84px}
-  .haut .g{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:60px;align-items:center}
-  h1{font-size:clamp(50px,5.15vw,64px)}
-  .haut .s{font-size:21px}
-  .colle{top:-38px;right:-14px;font-size:17px;padding:10px 16px}
-  .demo .g{grid-template-columns:340px minmax(0,1fr);gap:40px;align-items:start}
-  .tabs{grid-template-columns:1fr;gap:10px}
-  .tab{padding:18px 20px 20px}
-  .tab b{font-size:19px;font-stretch:118%;font-weight:740;letter-spacing:-.015em}
-  .tab span{display:block;color:var(--gris);font-size:15.5px;line-height:1.4;margin-top:6px}
-  .leg{display:none}
-  .bil .g{grid-template-columns:minmax(0,1fr) 440px;gap:64px}
+  .brd{display:inline}
+  .com .g{grid-template-columns:minmax(0,1fr) 470px;gap:64px}
   .prix{grid-template-columns:repeat(3,1fr)}
-  .dem .g{grid-template-columns:minmax(0,1fr) 480px;gap:64px;align-items:start}
+  .dem .g{grid-template-columns:minmax(0,1fr) 480px;gap:32px 64px;align-items:start}
+  .d-t{grid-column:1;grid-row:1}.d-x{grid-column:1;grid-row:2}.d-f{grid-column:2;grid-row:1/span 2}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -353,6 +320,8 @@ footer .src{font-size:13.5px;line-height:1.5;max-width:760px}
   <symbol id="ck" viewBox="0 0 20 20"><path d="M4.5 10.6l3.6 3.6 7.4-8.2"/></symbol>
   <symbol id="lg" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#1740D6"/><path d="M12 36 L24 11 L36 36" fill="none" stroke="#fff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="17" y="25.5" width="25" height="6.5" rx="3.25" fill="#DDF247"/></symbol>
   <symbol id="fl" viewBox="0 0 18 18"><path d="M3.5 9h11M10 4.5L14.5 9 10 13.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="hp" viewBox="0 0 20 20"><path d="M3 7.5h3.2L11 3.6v12.8L6.2 12.5H3z"/><path d="M13.6 7.2a4 4 0 010 5.6M15.8 5a7 7 0 010 10" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="pj" viewBox="0 0 20 20"><path d="M6 3.6v12.8L16.4 10z"/></symbol>
 </svg>
 
 <header class="tete" id="tete">
@@ -362,8 +331,8 @@ footer .src{font-size:13.5px;line-height:1.5;max-width:760px}
       <b>Auto-Soumission</b><i>QC</i><small>par Greetix</small>
     </a>
     <nav class="nav" aria-label="Sections">
-      <a href="#demo">Démo</a>
-      <a href="#calculateur">Calculateur</a>
+      <a href="#comment">Comment ça marche</a>
+      <a href="#garantie">Garantie</a>
       <a href="#tarifs">Tarifs</a>
       <a href="#questions">Questions</a>
     </nav>
@@ -373,171 +342,95 @@ footer .src{font-size:13.5px;line-height:1.5;max-width:760px}
 
 <main id="haut">
 <section class="haut" data-gsq-view="haut">
-  <div class="w g">
-    <div>
-      <span class="pl bl">Appels d'offres publics en construction, au Québec</span>
-      <h1>Soumissionnez<br><span class="hl">en minutes,</span><br>pas en jours.</h1>
-      <p class="s">Nos agents IA lisent l'appel d'offres, chiffrent votre bordereau avec vos propres prix et préparent le dossier complet. <strong>Vous validez. C'est déposé.</strong></p>
-      <div class="acts">
-        <a class="b b1" href="#demande" data-cta="haut">Recevoir mon bilan gratuit <svg aria-hidden="true"><use href="#fl"/></svg></a>
-        <a class="b b2" href="#demo" data-cta="haut-demo">Voir la démo</a>
-      </div>
-      <ul class="rass">
-        <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Vos prix restent chez vous</li>
-        <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Vous validez tout</li>
-        <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>En place en une semaine</li>
-      </ul>
-    </div>
-    <figure class="ecran" aria-label="Exemple d'écran : une soumission prête à valider">
-      <div class="colle">Prête en 4&nbsp;min&nbsp;12&nbsp;s</div>
-      <div class="barre"><svg aria-hidden="true"><use href="#lg"/></svg><span>Réfection d'aqueduc et d'égout, rue Principale</span><span class="pl gr">Exemple fictif</span></div>
-      <div class="corps">
-        <div class="tri">
-          <div><b class="num">312</b><span>pages lues</span></div>
-          <div><b class="num">148</b><span>postes chiffrés</span></div>
-          <div><b class="num">12/12</b><span>points conformes</span></div>
-        </div>
-        <div class="total"><span>Montant de votre soumission</span><b class="num">2&nbsp;184&nbsp;600&nbsp;$</b></div>
-        <div class="etats">
-          <span class="pl ve"><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>146 postes à vos prix</span>
-          <span class="pl am">2 postes à valider</span>
-        </div>
-        <div class="faux" aria-hidden="true">Valider et déposer <svg width="18" height="18"><use href="#fl"/></svg></div>
-      </div>
-    </figure>
-  </div>
-</section>
-
-<section class="conf" aria-label="Appels d'offres couverts">
   <div class="w">
-    <b>Les appels d'offres publiés au SEAO :</b>
-    <ul>
-      <li>Municipalités</li><li>Ministère des Transports</li><li>Sociétés d'État</li><li>Réseau de la santé</li><li>Centres de services scolaires</li>
-    </ul>
+    <span class="pl bl">Entrepreneurs en construction du Québec</span>
+    <h1>Gagnez plus de <span class="hl nw">contrats publics</span>,<br> avec la même équipe.</h1>
+    <p class="s">Nos agents IA préparent vos soumissions en quelques minutes, avec vos prix. Vous validez, c'est déposé.</p>
+
+    <div class="vsl attente" id="vsl">
+      <video id="vid" controls playsinline muted preload="metadata" poster="assets/vsl-affiche.jpg" data-gsq-video="vsl-v4" aria-label="Vidéo de 58 secondes : comment gagner plus de contrats publics">
+        <source src="assets/vsl.mp4" type="video/mp4">
+      </video>
+      <button class="son" id="son" type="button"><svg aria-hidden="true"><use href="#hp"/></svg>Activer le son</button>
+      <button class="jouer" id="jouer" type="button"><svg aria-hidden="true"><use href="#pj"/></svg>Regarder la vidéo, 58 s</button>
+      <div class="fin">
+        <p>Voyez les contrats que vous avez perdus de peu.</p>
+        <a class="b b1" href="#demande" data-cta="video-fin">Recevoir mon bilan gratuit <svg aria-hidden="true"><use href="#fl"/></svg></a>
+        <button type="button" id="revoir">Revoir la vidéo</button>
+      </div>
+    </div>
+
+    <div class="acts">
+      <a class="b b1" href="#demande" data-cta="haut">Recevoir mon bilan gratuit <svg aria-hidden="true"><use href="#fl"/></svg></a>
+    </div>
+    <p class="bil"><b>Votre bilan gratuit&nbsp;:</b> vos soumissions publiques des 24 derniers mois, vos contrats gagnés et ceux que vous avez perdus de peu. Reçu par courriel sous 2 jours ouvrables, sans engagement.</p>
+    <a class="gar-l" href="#garantie" data-cta="haut-garantie"><span><b>Garantie&nbsp;:</b> au moins 1 contrat gagné sur vos 10 premières soumissions, ou on vous rembourse.</span> <u>Voir la garantie</u></a>
+    <details class="texte">
+      <summary>Lire le texte de la vidéo</summary>
+      <p>Vous dirigez une entreprise de construction au Québec&nbsp;? Je vais vous montrer comment gagner plus de contrats publics. Au Québec, les contrats publics de construction représentent plus de treize milliards de dollars par année. Pourtant, la moitié de ces contrats est gagnée par moins de cinq cents entreprises, sur plus de cinquante mille entrepreneurs licenciés. Les entreprises qui gagnent le plus n'ont pas un meilleur taux de succès que les autres. Elles déposent simplement six fois plus de soumissions. Vous, chaque soumission vous prend des jours. Alors vous laissez passer des contrats que vous pourriez gagner. Avec Auto-Soumission, nos agents IA préparent votre soumission en quelques minutes, avec vos propres prix. Vous vérifiez, vous validez, et c'est déposé. Et c'est garanti&nbsp;: vous gagnez au moins un contrat sur vos dix premières soumissions, ou on vous rembourse. Vous voulez votre part de ces treize milliards&nbsp;? Demandez votre bilan gratuit, et voyez ce que vous laissez passer.</p>
+    </details>
   </div>
 </section>
 
-<section class="sec" data-gsq-view="chiffres">
+<section class="sec blanc" id="marche" data-gsq-view="marche">
   <div class="w">
     <p class="sur">Le marché public, en trois chiffres</p>
-    <h2>Le contrat va au plus bas prix. Celui qui soumissionne le plus gagne le plus.</h2>
+    <h2>Ceux qui gagnent le plus ne gagnent pas plus souvent. <br class="brd">Ils <span class="hl">soumissionnent plus.</span></h2>
     <ul class="ch">
-      <li><b class="num">89&nbsp;%</b><p>des contrats publics sont accordés au plus bas prix.</p><small>Conseil du trésor du Québec, 2024-2025</small></li>
-      <li><b class="num">4,07</b><p>soumissionnaires en moyenne par appel d'offres. Vos chances sont réelles.</p><small>Conseil du trésor du Québec, 2024-2025</small></li>
-      <li><b class="num">72&nbsp;%</b><p>des entrepreneurs ont déjà renoncé à un appel d'offres public. Trop long à préparer.</p><small>Sondage RCGT, 2020</small></li>
+      <li><em>Plus de</em><b class="num">13</b><strong>milliards&nbsp;$ par année</strong><p>C'est la valeur des contrats publics de construction accordés au Québec.</p></li>
+      <li><em>Moins de</em><b class="num">500</b><strong>entreprises</strong><p>gagnent la moitié de ces contrats. Plus de 50&nbsp;000 entrepreneurs détiennent une licence de la RBQ.</p></li>
+      <li><em>Ce qui les distingue</em><b class="num">6 fois</b><strong>plus de soumissions</strong><p>Les 10&nbsp;% qui gagnent le plus en déposent 86 en 24 mois. L'entrepreneur type&nbsp;: 13. Leur taux de succès n'est pas meilleur&nbsp;: 37&nbsp;%, contre 40&nbsp;%.</p></li>
     </ul>
+    <p class="src">Sources&nbsp;: données ouvertes du SEAO, avis de travaux de construction du 17 décembre 2024 au 16 décembre 2026&nbsp;; registre des licences de la RBQ, 16 décembre 2026. Nombre de soumissions et taux de succès (contrats gagnés sur soumissions dont le résultat est publié)&nbsp;: analyse Greetix de 81&nbsp;010 soumissions de 2&nbsp;788 entrepreneurs.</p>
+    <p class="suite">Ce qui vous freine, c'est le temps. Lire 300 pages, remplir le bordereau poste par poste, rassembler les documents&nbsp;: chaque soumission vous prend des jours.</p>
   </div>
 </section>
 
-<section class="sec blanc demo" id="demo" data-gsq-view="demo">
+<section class="sec com" id="comment" data-gsq-view="comment">
   <div class="w">
-    <p class="sur">La démo</p>
-    <h2>Du devis de 312 pages au dossier <span class="hl">prêt à déposer.</span></h2>
+    <p class="sur">Comment ça marche</p>
+    <h2>Votre soumission, prête en quelques minutes. La décision reste à vous.</h2>
     <div class="g">
+      <ol class="pas">
+        <li><b>1</b><div><h3>Vous choisissez l'appel d'offres.</h3><p>Chaque matin, vous recevez ceux de votre métier et de votre région&nbsp;: municipalités, ministère des Transports, réseau de la santé, centres de services scolaires.</p></div></li>
+        <li><b>2</b><div><h3>Nos agents&nbsp;IA préparent la soumission.</h3><p>Ils lisent le devis et les addendas, remplissent le bordereau avec vos prix et vérifient les documents exigés.</p></div></li>
+        <li><b>3</b><div><h3>Vous vérifiez, vous validez.</h3><p>Les postes incertains vous sont signalés. Rien n'est déposé sans votre accord.</p></div></li>
+      </ol>
       <div>
-        <div class="tabs" role="tablist" aria-label="Les quatre étapes">
-          <button class="tab on" role="tab" aria-selected="true" aria-controls="p1" id="t1" data-leg="Devis, plans, bordereau, addendas : tout est lu. Vous voyez d'un coup d'œil ce qui compte."><em>1</em><b>Lu</b><span>Devis, plans, bordereau, addendas : tout est lu. Vous voyez d'un coup d'œil ce qui compte.</span><i class="bar"></i></button>
-          <button class="tab" role="tab" aria-selected="false" aria-controls="p2" id="t2" data-leg="Chaque poste reçoit votre prix, repris de vos soumissions passées. Les postes incertains sont signalés."><em>2</em><b>Chiffré</b><span>Chaque poste reçoit votre prix, repris de vos soumissions passées. Les postes incertains sont signalés.</span><i class="bar"></i></button>
-          <button class="tab" role="tab" aria-selected="false" aria-controls="p3" id="t3" data-leg="Licence, garantie, attestations, signatures : rien ne manque, aucune erreur de calcul."><em>3</em><b>Vérifié</b><span>Licence, garantie, attestations, signatures : rien ne manque, aucune erreur de calcul.</span><i class="bar"></i></button>
-          <button class="tab" role="tab" aria-selected="false" aria-controls="p4" id="t4" data-leg="Vous regardez le total, vous validez les deux postes signalés. C'est déposé."><em>4</em><b>Déposé</b><span>Vous regardez le total, vous validez les deux postes signalés. C'est déposé.</span><i class="bar"></i></button>
-        </div>
-      </div>
-      <div>
-        <p class="leg" id="leg" aria-hidden="true"></p>
-        <div class="pans">
-          <div class="pan on" id="p1" role="tabpanel" aria-labelledby="t1">
-            <div class="ecran"><div class="barre"><svg aria-hidden="true"><use href="#lg"/></svg><span>Lecture de l'appel d'offres</span><span class="pl ve">Lu en 40 s</span></div>
-              <div class="corps">
-                <div class="docs">
-                  <span class="pl bl r" style="--i:0">Devis, 312 pages</span><span class="pl bl r" style="--i:1">Bordereau</span><span class="pl bl r" style="--i:2">Plans</span><span class="pl bl r" style="--i:3">3 addendas</span>
-                </div>
-                <dl class="kv">
-                  <div class="r" style="--i:4"><dt>Dépôt des soumissions</dt><dd>14 janvier, 14 h</dd></div>
-                  <div class="r" style="--i:5"><dt>Garantie de soumission</dt><dd>10 % du montant</dd></div>
-                  <div class="r" style="--i:6"><dt>Licence RBQ exigée</dt><dd>1.4 Routes et canalisation</dd></div>
-                  <div class="r" style="--i:7"><dt>Visite des lieux</dt><dd>Obligatoire, 6 janvier</dd></div>
-                  <div class="r" style="--i:8"><dt>Bordereau</dt><dd>148 postes à chiffrer</dd></div>
-                </dl>
-              </div>
+        <figure class="ecran" aria-label="Exemple d'écran : une soumission prête à valider">
+          <div class="colle">Prête en quelques minutes</div>
+          <div class="barre"><svg aria-hidden="true"><use href="#lg"/></svg><span>Réfection d'aqueduc</span><span class="pl gr">Exemple fictif</span></div>
+          <div class="corps">
+            <div class="tri">
+              <div><b class="num">312</b><span>pages lues</span></div>
+              <div><b class="num">148</b><span>postes chiffrés</span></div>
+              <div><b class="num">12/12</b><span>points conformes</span></div>
             </div>
-          </div>
-          <div class="pan" id="p2" role="tabpanel" aria-labelledby="t2">
-            <div class="ecran"><div class="barre"><svg aria-hidden="true"><use href="#lg"/></svg><span>Bordereau de soumission</span><span class="pl bl">148 postes</span></div>
-              <div class="corps">
-                <table class="bord">
-                  <thead><tr><th>Poste</th><th class="d m">Quantité</th><th class="d m">Prix unitaire</th><th class="d">Total</th><th>Source</th></tr></thead>
-                  <tbody>
-                    <tr class="r" style="--i:0"><td>Excavation de tranchée</td><td class="d m">1 850 m³</td><td class="d m">38,50 $</td><td class="d">71 225 $</td><td><span class="pl ve">Vos prix</span></td></tr>
-                    <tr class="r" style="--i:1"><td>Conduite d'aqueduc 200 mm</td><td class="d m">640 m</td><td class="d m">212,00 $</td><td class="d">135 680 $</td><td><span class="pl ve">Vos prix</span></td></tr>
-                    <tr class="r" style="--i:2"><td>Regard d'égout 1 200 mm</td><td class="d m">14 un.</td><td class="d m">6 450,00 $</td><td class="d">90 300 $</td><td><span class="pl ve">Vos prix</span></td></tr>
-                    <tr class="r" style="--i:3"><td>Enrobé bitumineux</td><td class="d m">920 t</td><td class="d m">148,00 $</td><td class="d">136 160 $</td><td><span class="pl ve">Vos prix</span></td></tr>
-                    <tr class="r" style="--i:4"><td>Gestion de la circulation</td><td class="d m">1 global</td><td class="d m">84 000,00 $</td><td class="d">84 000 $</td><td><span class="pl am">À valider</span></td></tr>
-                  </tbody>
-                </table>
-                <div class="pied r" style="--i:6"><span>Total, 148 postes</span><b class="num">2 184 600 $</b></div>
-              </div>
+            <div class="total"><span>Montant de votre soumission</span><b class="num">2&nbsp;184&nbsp;600&nbsp;$</b></div>
+            <div class="etats">
+              <span class="pl ve"><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>146 postes à vos prix</span>
+              <span class="pl am">2 postes à valider</span>
             </div>
+            <div class="faux" aria-hidden="true">Valider et déposer <svg width="18" height="18"><use href="#fl"/></svg></div>
           </div>
-          <div class="pan" id="p3" role="tabpanel" aria-labelledby="t3">
-            <div class="ecran"><div class="barre"><svg aria-hidden="true"><use href="#lg"/></svg><span>Contrôle de conformité</span><span class="pl ve">Conforme</span></div>
-              <div class="corps">
-                <div class="entete"><b>12 points sur 12</b><span class="pl ve"><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Rien ne manque</span></div>
-                <ul class="liste">
-                  <li class="r" style="--i:0"><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Formulaire de soumission rempli</li>
-                  <li class="r" style="--i:1"><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Garantie de soumission jointe</li>
-                  <li class="r" style="--i:2"><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Licence RBQ valide, bonne sous-catégorie</li>
-                  <li class="r" style="--i:3"><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Attestation de Revenu Québec à jour</li>
-                  <li class="r" style="--i:4"><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Les 3 addendas pris en compte</li>
-                  <li class="r" style="--i:5"><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Bordereau sans erreur de calcul</li>
-                  <li class="r" style="--i:6"><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Signatures aux bons endroits</li>
-                </ul>
-                <p class="fic r" style="--i:7">Et 5 autres vérifications.</p>
-              </div>
-            </div>
-          </div>
-          <div class="pan" id="p4" role="tabpanel" aria-labelledby="t4">
-            <div class="ecran"><div class="barre"><svg aria-hidden="true"><use href="#lg"/></svg><span>Validation</span><span class="pl bl">Votre décision</span></div>
-              <div class="corps">
-                <div class="total" style="margin-top:0"><span>Montant de votre soumission</span><b class="num">2&nbsp;184&nbsp;600&nbsp;$</b></div>
-                <div class="aval">
-                  <div class="r" style="--i:1"><span>Gestion de la circulation</span><span class="pl ve"><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Validé</span></div>
-                  <div class="r" style="--i:3"><span>Remise en état des terrains</span><span class="pl ve"><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Validé</span></div>
-                </div>
-                <div class="faux r" style="--i:6" aria-hidden="true">Valider et déposer <svg width="18" height="18"><use href="#fl"/></svg></div>
-                <div class="depot"><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Déposée à 14 h 52. Accusé de réception au dossier.</div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <p class="fic">Exemple fictif, pour illustrer. Les montants et les délais varient selon l'appel d'offres.</p>
+        </figure>
       </div>
     </div>
   </div>
 </section>
 
-<section class="sec" data-gsq-view="avant-apres">
+<section class="sec" id="garantie" data-gsq-view="garantie" style="padding-top:0">
   <div class="w">
-    <p class="sur">Avant, après</p>
-    <h2>Vos estimateurs chiffrent. Ils ne recopient plus.</h2>
-    <div class="aa">
-      <div class="av">
-        <h3>Aujourd'hui <span class="t">3 jours</span></h3>
-        <ul>
-          <li>300 pages à lire avant de savoir si ça vaut la peine.</li>
-          <li>Le bordereau retapé à la main, poste par poste.</li>
-          <li>Un papier oublié, et la soumission est rejetée.</li>
-          <li>Vous laissez passer des appels d'offres, faute de temps.</li>
-        </ul>
-      </div>
-      <div class="ap">
-        <h3>Avec Auto-Soumission QC <span class="t hl">4 minutes</span></h3>
-        <ul>
-          <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>L'essentiel de l'appel d'offres sur un seul écran.</li>
-          <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Le bordereau rempli avec vos propres prix.</li>
-          <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>12 points de conformité vérifiés avant le dépôt.</li>
-          <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Vous répondez à tous les appels d'offres qui en valent la peine.</li>
-        </ul>
-      </div>
+    <div class="garb">
+      <p class="sur">Notre garantie</p>
+      <h2>Au moins 1 contrat gagné sur vos 10 premières soumissions, ou on vous rembourse.</h2>
+      <ol class="g3">
+        <li><b>1</b>Vous déposez 10 soumissions préparées avec Auto-Soumission.</li>
+        <li><b>2</b>Si aucune ne vous donne un contrat, vous nous écrivez.</li>
+        <li><b>3</b>On vous rembourse tout ce que vous nous avez payé&nbsp;: la mise en route et les mensualités.</li>
+      </ol>
+      <p class="petit">La garantie vaut pour les forfaits Pro et Sur mesure, sur vos 10 premières soumissions déposées dans vos 12 premiers mois. Elle est écrite dans votre contrat.</p>
+      <a class="b b1" href="#demande" data-cta="garantie">Recevoir mon bilan gratuit <svg aria-hidden="true"><use href="#fl"/></svg></a>
     </div>
   </div>
 </section>
@@ -545,80 +438,46 @@ footer .src{font-size:13.5px;line-height:1.5;max-width:760px}
 <section class="sec blanc" id="calculateur" data-gsq-view="calculateur">
   <div class="w">
     <p class="sur">Le calculateur</p>
-    <h2>Combien de contrats de plus, avec la même équipe ?</h2>
-    <p class="intro">Glissez vos chiffres. Le calcul se fait sous vos yeux.</p>
+    <h2>Combien de contrats de plus, avec la même équipe&nbsp;?</h2>
+    <p class="intro">Déplacez les curseurs pour entrer vos chiffres.</p>
     <div class="calc">
       <div class="in">
-        <div class="champ"><label for="cn">Soumissions par an <output id="on" for="cn">40</output></label><input type="range" id="cn" min="5" max="150" step="1" value="40"></div>
-        <div class="champ"><label for="ct">Taux de réussite <output id="ot" for="ct">20 %</output></label><input type="range" id="ct" min="5" max="50" step="1" value="20"></div>
-        <div class="champ"><label for="cm">Valeur moyenne d'un contrat <output id="om" for="cm">800 000 $</output></label><input type="range" id="cm" min="100000" max="5000000" step="50000" value="800000"></div>
+        <div class="champ"><label for="cn">Soumissions par an <output id="on" for="cn">20</output></label><input type="range" id="cn" min="5" max="150" step="1" value="20"></div>
+        <div class="champ"><label for="ct">Taux de succès <output id="ot" for="ct">35&nbsp;%</output></label><input type="range" id="ct" min="5" max="60" step="1" value="35"></div>
+        <div class="champ"><label for="cm">Valeur moyenne d'un contrat <output id="om" for="cm">600 000&nbsp;$</output></label><input type="range" id="cm" min="100000" max="5000000" step="50000" value="600000"></div>
       </div>
       <div class="out" aria-live="polite">
-        <span>Contrats en plus, estimés</span>
-        <div class="gros num"><span class="hl" id="res">+ 1,9 M$</span></div>
+        <span>Valeur des contrats gagnés en plus</span>
+        <div class="gros num"><span class="hl" id="res">+ 1,3 M$</span></div>
         <p class="par">par an</p>
         <div class="det">
-          <div><b class="num" id="rs">+ 12</b><span>soumissions déposées de plus</span></div>
-          <div><b class="num" id="rc">+ 2,4</b><span>contrats gagnés de plus</span></div>
+          <div><b class="num" id="rs">+ 6</b><span>soumissions déposées de plus</span></div>
+          <div><b class="num" id="rc">+ 2,1</b><span>contrats gagnés de plus</span></div>
         </div>
-        <p class="hyp">Hypothèse : 30 % de soumissions en plus grâce au temps gagné, au même taux de réussite. Une estimation, pas une promesse.</p>
+        <p class="hyp">Hypothèse prudente&nbsp;: 30&nbsp;% de soumissions en plus grâce au temps gagné, au même taux de succès. C'est une estimation, pas une promesse.</p>
         <a class="b b1" href="#demande" data-cta="calculateur">Recevoir mon bilan gratuit <svg aria-hidden="true"><use href="#fl"/></svg></a>
       </div>
     </div>
   </div>
 </section>
 
-<section class="sec bil" id="bilan" data-gsq-view="bilan">
-  <div class="w g">
-    <div>
-      <p class="sur">Gratuit, sans engagement</p>
-      <h2>Votre bilan, tiré de vos vraies soumissions publiques.</h2>
-      <ul class="liste">
-        <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Combien de soumissions vous avez déposées depuis 24 mois, et combien vous en avez gagné.</li>
-        <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Les contrats perdus par moins de 5 %.</li>
-        <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Les concurrents que vous croisez le plus, et leurs prix.</li>
-        <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Ce que vous gagneriez à soumissionner plus.</li>
-      </ul>
-      <a class="b b1" href="#demande" data-cta="bilan">Recevoir mon bilan gratuit <svg aria-hidden="true"><use href="#fl"/></svg></a>
-      <p class="preuve">Nous avons déjà analysé 24 mois de soumissions publiques de <strong class="num">2&nbsp;788</strong> entrepreneurs du Québec, à partir des données ouvertes du SEAO et du registre de la RBQ.</p>
-    </div>
-    <figure class="ecran fiche" aria-label="Exemple de bilan">
-      <div class="barre"><svg aria-hidden="true"><use href="#lg"/></svg><span>Bilan de Construction Exemple inc.</span><span class="pl gr">Exemple fictif</span></div>
-      <div class="corps">
-        <div class="tri">
-          <div><b class="num">64</b><span>soumissions en 24 mois</span></div>
-          <div><b class="num">11</b><span>contrats gagnés, soit 17 %</span></div>
-          <div><b class="num">9</b><span>perdues par moins de 5 %</span></div>
-          <div><b class="num">6,8 %</b><span>d'écart moyen avec le plus bas</span></div>
-        </div>
-        <div class="rivaux">
-          <p>Vos concurrents les plus fréquents</p>
-          <div><span>Pavages Exemple ltée</span><b class="num">23 fois</b></div>
-          <div><span>Excavation Modèle inc.</span><b class="num">17 fois</b></div>
-          <div><span>Groupe Témoin</span><b class="num">12 fois</b></div>
-        </div>
-      </div>
-    </figure>
-  </div>
-</section>
-
-<section class="sec blanc" id="tarifs" data-gsq-view="tarifs">
+<section class="sec" id="tarifs" data-gsq-view="tarifs">
   <div class="w">
     <p class="sur">Tarifs</p>
-    <h2>Un seul contrat gagné de plus, et l'abonnement est payé.</h2>
+    <h2>Des prix affichés, une garantie écrite.</h2>
     <div class="prix">
       <div class="fo">
         <h3>Essentiel</h3>
-        <p>Ne manquez plus un bon appel d'offres, et sachez à quel prix soumissionnent vos concurrents.</p>
+        <p>Pour ne plus manquer un bon appel d'offres.</p>
         <div class="mt"><b class="num">390&nbsp;$</b><span>par mois</span></div>
         <ul class="liste">
           <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Les appels d'offres de votre métier et de votre région, chaque matin</li>
-          <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Un avis clair pour chacun : on y va, ou on passe</li>
-          <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Les prix de vos concurrents et votre bilan mensuel</li>
-          <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Alertes d'addendas</li>
+          <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Un avis pour chacun&nbsp;: on y va, ou on passe</li>
+          <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Les prix de vos concurrents</li>
+          <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Les alertes d'addendas</li>
           <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>1 utilisateur</li>
         </ul>
-        <a class="b b2" href="#demande" data-cta="tarif-essentiel">Commencer</a>
+        <a class="b b2" href="#demande" data-cta="tarif-essentiel">Commencer par mon bilan gratuit</a>
       </div>
       <div class="fo reco">
         <span class="reco-t">Recommandé</span>
@@ -626,93 +485,78 @@ footer .src{font-size:13.5px;line-height:1.5;max-width:760px}
         <p>Nos agents IA préparent vos soumissions. Vous validez.</p>
         <div class="mt"><b class="num">990&nbsp;$</b><span>par mois</span></div>
         <ul class="liste">
-          <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Tout l'Essentiel</li>
-          <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Devis, plans et addendas lus pour vous</li>
-          <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Bordereau chiffré avec vos prix, jusqu'à 10 soumissions par mois</li>
-          <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Formulaires du donneur d'ordre remplis</li>
-          <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Contrôle de conformité avant chaque dépôt</li>
+          <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Tout le forfait Essentiel</li>
+          <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Jusqu'à 10 soumissions préparées par mois</li>
+          <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Le bordereau rempli avec vos prix</li>
+          <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Les formulaires du donneur d'ouvrage, remplis</li>
+          <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Un contrôle de conformité avant chaque dépôt</li>
           <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>3 utilisateurs</li>
+          <li class="gl"><svg class="ck" aria-hidden="true"><use href="#ck"/></svg><span><span class="hl">Garantie comprise</span></span></li>
         </ul>
-        <a class="b b1" href="#demande" data-cta="tarif-pro">Recevoir mon bilan gratuit</a>
+        <a class="b b1" href="#demande" data-cta="tarif-pro">Commencer par mon bilan gratuit</a>
       </div>
       <div class="fo">
         <h3>Sur mesure</h3>
-        <p>Tout est préparé pour vous, à votre façon, sans limite.</p>
-        <div class="mt"><b>Sur devis</b></div>
+        <p>Pour les équipes qui soumissionnent chaque semaine.</p>
+        <div class="mt"><b class="pt">Prix sur demande</b></div>
         <ul class="liste">
-          <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Tout le Pro</li>
+          <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Tout le forfait Pro</li>
           <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Soumissions illimitées</li>
           <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Branchement direct à votre logiciel</li>
-          <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Analyse de vos soumissions perdues et stratégie de prix</li>
-          <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Utilisateurs illimités, réponse en 4 heures</li>
+          <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>L'analyse de vos soumissions perdues</li>
+          <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Utilisateurs illimités</li>
+          <li class="gl"><svg class="ck" aria-hidden="true"><use href="#ck"/></svg><span><span class="hl">Garantie comprise</span></span></li>
         </ul>
-        <a class="b b2" href="#demande" data-cta="tarif-sur-mesure">Parler à Sami</a>
+        <a class="b b2" href="#demande" data-cta="tarif-sur-mesure">Commencer par mon bilan gratuit</a>
       </div>
     </div>
     <div class="plus">
       <div>
-        <h3>+ Intégration à vos outils</h3>
-        <p>On reprend vos prix depuis votre logiciel ou Excel, on règle vos gabarits, et on vous accompagne sur vos 3 premières soumissions.</p>
-        <b class="p num">À partir de 2&nbsp;500&nbsp;$, une fois</b>
+        <h3>Mise en route&nbsp;: à partir de 2&nbsp;500&nbsp;$, une seule fois</h3>
+        <p>On reprend vos prix depuis votre logiciel ou Excel, on règle vos gabarits et on vous accompagne sur vos 3 premières soumissions. Requise pour le forfait Pro, comprise dans le Sur mesure.</p>
       </div>
-      <div class="gar">
-        <h3>Garantie 30 %</h3>
-        <p>Si vos 3 premières soumissions ne vous font pas gagner au moins 30 % de temps, l'intégration vous est remboursée.</p>
-      </div>
-      <div>
-        <h3>Offre Pionniers</h3>
-        <p>5 places jusqu'au 31 janvier 2027 : intégration à moitié prix et mensualité bloquée 24 mois, en échange de votre avis.</p>
+      <div class="pio">
+        <h3>Offre Pionniers&nbsp;: 5 places jusqu'au 31&nbsp;janvier&nbsp;2027</h3>
+        <p>La mise en route à moitié prix et votre mensualité bloquée pendant 24 mois, en échange de vos commentaires et, si vous êtes satisfait, d'un témoignage.</p>
       </div>
     </div>
-    <p class="note">Prix en dollars canadiens, taxes en sus. Payé à l'année : 2 mois offerts. L'intégration est requise pour le forfait Pro et comprise dans le Sur mesure. Engagement de 12 mois pour Pro et Sur mesure.</p>
-  </div>
-</section>
-
-<section class="sec" data-gsq-view="fondateur">
-  <div class="w">
-    <div class="qui">
-      <div class="av" aria-hidden="true">SK</div>
-      <div>
-        <blockquote>«&nbsp;Je vous installe Auto-Soumission QC moi-même : vos prix, vos gabarits, vos outils. Et quand vous avez une question, c'est à moi que vous parlez.&nbsp;»</blockquote>
-        <div class="sig">
-          <b>Sami Kessam</b><span>Greetix, Montréal</span>
-          <span class="gx" role="img" aria-label="Greetix"></span>
-        </div>
-      </div>
-    </div>
+    <p class="note">Prix en dollars canadiens, taxes en sus. Paiement annuel&nbsp;: 2 mois gratuits. Engagement de 12 mois pour les forfaits Pro et Sur mesure.</p>
   </div>
 </section>
 
 <section class="sec blanc" id="questions" data-gsq-view="questions">
   <div class="w">
     <p class="sur">Vos questions</p>
-    <h2>Ce qu'on nous demande avant de commencer.</h2>
-    <div class="faq">
-      <details><summary>Est-ce que la soumission part sans moi ?</summary><p>Non. Nos agents IA préparent tout, mais rien n'est déposé sans votre validation. Vous voyez le total, les postes signalés et le contrôle de conformité, puis vous décidez.</p></details>
-      <details><summary>Mes prix, c'est mon secret. Où vont-ils ?</summary><p>Ils restent à vous. Ils servent uniquement à préparer vos soumissions, ne sont jamais partagés et ne servent jamais pour un autre entrepreneur. C'est écrit au contrat.</p></details>
-      <details><summary>Est-ce que je peux me fier aux prix proposés ?</summary><p>Chaque prix montre d'où il vient : votre liste de prix ou une de vos soumissions passées. Quand un poste est incertain, il est marqué «&nbsp;à valider&nbsp;» et c'est votre estimateur qui tranche.</p></details>
-      <details><summary>J'ai déjà un logiciel d'estimation, ou Excel.</summary><p>Tant mieux, on ne le remplace pas. On s'y branche : vos prix en sortent, et le bordereau chiffré y retourne dans votre format.</p></details>
-      <details><summary>Combien de temps pour démarrer ?</summary><p>Une semaine. Vous nous envoyez 3 anciennes soumissions, on s'occupe du reste, et votre prochaine soumission en profite déjà.</p></details>
-      <details><summary>D'où viennent les prix de mes concurrents ?</summary><p>Des résultats d'ouverture publiés au SEAO, qui donnent le nom des soumissionnaires et leurs montants. On les rassemble pour vous, appel d'offres par appel d'offres.</p></details>
-      <details><summary>Et si je ne gagne pas de temps ?</summary><p>Si vos 3 premières soumissions ne vous font pas gagner au moins 30 % de temps, l'intégration vous est remboursée.</p></details>
+    <h2>Les questions qu'on se pose avant de commencer.</h2>
+    <div class="faq" data-gsq-faq>
+      <details><summary>Est-ce qu'une soumission peut partir sans moi&nbsp;?</summary><p>Non. On prépare tout, mais rien n'est déposé sans votre validation. Vous voyez le total, les postes signalés et le contrôle de conformité, puis vous décidez. La soumission reste la vôtre et vous en restez responsable, comme aujourd'hui.</p></details>
+      <details><summary>Mes prix sont confidentiels. Où vont-ils&nbsp;?</summary><p>Ils restent à vous. Ils servent seulement à préparer vos soumissions. Ils ne sont jamais partagés, ni utilisés pour un autre entrepreneur. C'est écrit dans votre contrat.</p></details>
+      <details><summary>Est-ce que je peux me fier aux prix proposés&nbsp;?</summary><p>Chaque prix indique d'où il vient&nbsp;: votre liste de prix ou une de vos anciennes soumissions. Un poste incertain est marqué «&nbsp;à valider&nbsp;». Un poste sans prix connu, par exemple un sous-traitant à faire coter, reste vide et signalé. C'est votre estimateur qui tranche.</p></details>
+      <details><summary>Qui s'occupe du cautionnement et des attestations&nbsp;?</summary><p>Vous. Votre signature, votre cautionnement de soumission et vos attestations (Revenu Québec, Autorité des marchés publics) ne peuvent pas être fournis à votre place. Le contrôle de conformité vous dit ce qui manque avant le dépôt.</p></details>
+      <details><summary>Comment fonctionne la garantie&nbsp;?</summary><p>Vous déposez 10 soumissions préparées avec Auto-Soumission dans vos 12 premiers mois. Si aucune ne vous donne un contrat, on vous rembourse tout ce que vous nous avez payé&nbsp;: la mise en route et les mensualités. La garantie vaut pour les forfaits Pro et Sur mesure.</p></details>
+      <details><summary>J'ai déjà un logiciel d'estimation, ou Excel.</summary><p>On ne le remplace pas. On reprend vos prix depuis votre logiciel ou Excel, et le bordereau rempli vous revient dans votre format. Le branchement direct à votre logiciel fait partie du forfait Sur mesure.</p></details>
+      <details><summary>Combien de temps pour démarrer&nbsp;?</summary><p>Une semaine. Vous nous envoyez 3 anciennes soumissions, on s'occupe du reste.</p></details>
+      <details><summary>D'où viennent les prix de mes concurrents&nbsp;?</summary><p>Des résultats d'ouverture publiés au SEAO. Ils donnent le nom de chaque soumissionnaire et son montant. On les rassemble pour vous, appel d'offres par appel d'offres.</p></details>
     </div>
   </div>
 </section>
 
 <section class="sec dem" id="demande" data-gsq-view="demande">
   <div class="w g">
-    <div>
+    <div class="d-t">
       <p class="sur">Gratuit, sans engagement</p>
-      <h2>Recevez votre bilan. Voyez ce que vous <span class="hl">laissez passer.</span></h2>
+      <h2>Recevez votre bilan. Voyez les contrats que vous avez <span class="hl">perdus de peu.</span></h2>
+      <p class="intro">Vos soumissions publiques sont publiées au SEAO. On les analyse pour vous et on vous envoie&nbsp;:</p>
       <ul class="liste">
-        <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Préparé à partir de vos soumissions publiques des 24 derniers mois.</li>
-        <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Envoyé par courriel sous 2 jours ouvrables.</li>
-        <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>Une démonstration de 20 minutes, seulement si vous le voulez.</li>
+        <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>le nombre de soumissions déposées depuis 24 mois, et le nombre gagné&nbsp;;</li>
+        <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>les contrats que vous avez perdus par moins de 5&nbsp;%&nbsp;;</li>
+        <li><svg class="ck" aria-hidden="true"><use href="#ck"/></svg>les concurrents que vous croisez le plus, et leurs prix.</li>
       </ul>
     </div>
-    <div>
+    <div class="d-f">
       <form id="f" novalidate>
         <div id="e1">
+          <h3>Votre bilan gratuit</h3>
           <div class="etape"><span>Étape 1 sur 2</span><i></i></div>
           <div class="f"><label for="entreprise">Nom de votre entreprise</label><input id="entreprise" name="entreprise" autocomplete="organization" maxlength="200" required><span class="err">Indiquez le nom de l'entreprise.</span></div>
           <div class="f"><label for="courriel">Votre courriel</label><input id="courriel" name="courriel" type="email" inputmode="email" autocomplete="email" maxlength="200" required><span class="err">Indiquez un courriel valide.</span></div>
@@ -720,6 +564,7 @@ footer .src{font-size:13.5px;line-height:1.5;max-width:760px}
           <p class="sous">Aucune carte de crédit. Aucun engagement.</p>
         </div>
         <div id="e2" hidden>
+          <h3>Dernière étape</h3>
           <div class="etape"><span>Étape 2 sur 2</span><i></i></div>
           <div class="deux">
             <div class="f"><label for="nom">Votre nom</label><input id="nom" name="nom" autocomplete="name" maxlength="200" required><span class="err">Indiquez votre nom.</span></div>
@@ -738,6 +583,31 @@ footer .src{font-size:13.5px;line-height:1.5;max-width:760px}
           <p>Votre bilan arrive par courriel sous 2 jours ouvrables. Sami Kessam vous écrira lui-même.</p>
         </div>
       </form>
+      <div class="sami">
+        <div class="av" aria-hidden="true">SK</div>
+        <p><b>Sami Kessam, Greetix, Montréal.</b> C'est moi qui prépare votre bilan et qui vous l'envoie. Si vous avez une question, c'est à moi que vous parlez.</p>
+      </div>
+      <p class="pio-l"><span class="pl am">Offre Pionniers&nbsp;: 5 places jusqu'au 31 janvier 2027</span></p>
+    </div>
+    <div class="d-x">
+      <p class="fic-t">À quoi ressemble un bilan&nbsp;:</p>
+      <figure class="ecran fiche" aria-label="Exemple de bilan">
+        <div class="barre"><svg aria-hidden="true"><use href="#lg"/></svg><span>Votre bilan</span><span class="pl gr">Exemple fictif</span></div>
+        <div class="corps">
+          <div class="tri">
+            <div><b class="num">38</b><span>soumissions en 24&nbsp;mois</span></div>
+            <div><b class="num">14</b><span>contrats gagnés, soit 37&nbsp;%</span></div>
+            <div><b class="num">6</b><span>perdues par moins de&nbsp;5&nbsp;%</span></div>
+            <div><b class="num">4,2&nbsp;%</b><span>d'écart moyen avec le plus bas</span></div>
+          </div>
+          <div class="rivaux">
+            <p>Vos concurrents les plus fréquents</p>
+            <div><span>Pavages Exemple ltée</span><b class="num">14 fois</b></div>
+            <div><span>Excavation Modèle inc.</span><b class="num">11 fois</b></div>
+            <div><span>Groupe Témoin</span><b class="num">8 fois</b></div>
+          </div>
+        </div>
+      </figure>
     </div>
   </div>
 </section>
@@ -748,9 +618,10 @@ footer .src{font-size:13.5px;line-height:1.5;max-width:760px}
     <div>
       <a class="logo" href="#haut" aria-label="Auto-Soumission QC"><svg aria-hidden="true"><use href="#lg"/></svg><b>Auto-Soumission</b><i>QC</i></a>
       <p class="par">Un service de <span class="gx" role="img" aria-label="Greetix"></span></p>
-      <p class="src" style="margin-top:16px">Sources des chiffres : Secrétariat du Conseil du trésor du Québec, statistiques sur les contrats des organismes publics, 2024-2025 ; sondage Raymond Chabot Grant Thornton, 2020. Les écrans montrés sont des exemples fictifs.</p>
+      <p class="src">Sources des chiffres&nbsp;: données ouvertes du SEAO (CC-BY 4.0), avis de travaux de construction du 17 décembre 2024 au 16 décembre 2026&nbsp;; registre des licences de la Régie du bâtiment du Québec, 16 décembre 2026&nbsp;; analyse Greetix. Les écrans montrés sont des exemples fictifs.</p>
     </div>
     <ul>
+      <li><a href="mailto:sami@greetix.ai">sami@greetix.ai</a></li>
       <li><a href="confidentialite.html">Confidentialité</a></li>
       <li><button type="button" id="temoins">Gérer mes témoins</button></li>
       <li>© <span id="an">2026</span> Greetix</li>
@@ -764,7 +635,7 @@ footer .src{font-size:13.5px;line-height:1.5;max-width:760px}
 <script>
 (function(){
   'use strict';
-  var $=function(s,c){return (c||document).querySelector(s)}, $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+  var $=function(s,c){return (c||document).querySelector(s)};
   function suivi(n,p){try{if(window.gsqTrack)window.gsqTrack(n,p||{})}catch(e){}}
   var nf=new Intl.NumberFormat('fr-CA'), nf1=new Intl.NumberFormat('fr-CA',{maximumFractionDigits:1});
   $('#an').textContent=new Date().getFullYear();
@@ -774,42 +645,54 @@ footer .src{font-size:13.5px;line-height:1.5;max-width:760px}
   function defile(){
     var y=window.scrollY||0;
     tete.classList.toggle('fil',y>8);
-    bas.classList.toggle('vu',y>520&&!demVue);
+    var vu=y>520&&!demVue;
+    bas.classList.toggle('vu',vu);
+    document.documentElement.style.setProperty('--gsq-bas',vu&&getComputedStyle(bas).display!=='none'?'74px':'0px');
   }
   window.addEventListener('scroll',defile,{passive:true}); defile();
   if('IntersectionObserver' in window){
     new IntersectionObserver(function(e){demVue=e[0].isIntersecting;defile()},{threshold:.15}).observe(dem);
   }
 
-  /* Démo */
-  var demo=$('#demo'), tabs=$$('.tab',demo), pans=$$('.pan',demo), leg=$('#leg'), cur=0;
-  function va(i,manuel){
-    cur=(i+tabs.length)%tabs.length;
-    tabs.forEach(function(t,k){
-      var on=k===cur; t.classList.remove('on'); t.setAttribute('aria-selected',on?'true':'false'); t.tabIndex=on?0:-1;
-      pans[k].classList.toggle('on',on);
-    });
-    void tabs[cur].offsetWidth; /* relance la barre de progression */
-    tabs[cur].classList.add('on');
-    leg.textContent=tabs[cur].getAttribute('data-leg');
-    if(manuel) suivi('demo_etape',{etape:cur+1});
+  /* Vidéo : lecture muette au départ, puis reprise du début avec le son */
+  var vsl=$('#vsl'), vid=$('#vid'), ecoute=false, vu={}, visible=true;
+  function etat(e){vsl.className='vsl '+e}
+  function lire(){var p=vid.play();if(p&&p.catch)p.catch(function(){});return p}
+  function avecSon(){
+    ecoute=true; vid.loop=false; vid.muted=false; vid.controls=true;
+    try{vid.currentTime=0}catch(x){}
+    lire(); etat('son'); suivi('vsl_son',{});
   }
-  tabs.forEach(function(t,k){
-    t.addEventListener('click',function(){va(k,true)});
-    t.addEventListener('keydown',function(e){
-      if(e.key==='ArrowRight'||e.key==='ArrowDown'){e.preventDefault();va(cur+1,true);tabs[cur].focus()}
-      if(e.key==='ArrowLeft'||e.key==='ArrowUp'){e.preventDefault();va(cur-1,true);tabs[cur].focus()}
-    });
-    $('.bar',t).addEventListener('animationend',function(){va(cur+1,false)});
+  vid.controls=false;
+  $('#son').addEventListener('click',avecSon);
+  $('#jouer').addEventListener('click',avecSon);
+  $('#revoir').addEventListener('click',avecSon);
+  vid.addEventListener('click',function(e){if(!ecoute){e.preventDefault();avecSon()}});
+  vid.addEventListener('timeupdate',function(){
+    if(!ecoute||!vid.duration)return;
+    var pct=vid.currentTime/vid.duration*100;
+    [25,50,75].forEach(function(m){if(pct>=m&&!vu[m]){vu[m]=true;suivi('vsl_ecoute',{pourcentage:m})}});
   });
-  va(0,false);
-  ['mouseenter','focusin'].forEach(function(ev){$('.pans',demo).addEventListener(ev,function(){demo.classList.add('halte')})});
-  ['mouseleave','focusout'].forEach(function(ev){$('.pans',demo).addEventListener(ev,function(){demo.classList.remove('halte')})});
+  vid.addEventListener('ended',function(){
+    if(!ecoute)return;
+    if(!vu[100]){vu[100]=true;suivi('vsl_ecoute',{pourcentage:100})}
+    vid.controls=false; etat('fin');
+  });
+  var calme=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var eco=!!(navigator.connection&&navigator.connection.saveData);
+  if(!calme&&!eco){
+    vid.muted=true; vid.loop=true;
+    var p=lire();
+    if(p&&p.then) p.then(function(){if(!ecoute)etat('muet')},function(){});
+    vid.addEventListener('playing',function(){if(!ecoute&&vid.muted)etat('muet')});
+  }
   if('IntersectionObserver' in window){
     new IntersectionObserver(function(e){
-      if(e[0].isIntersecting){ if(!demo.classList.contains('go')){demo.classList.add('go');va(0,false)} demo.classList.remove('hors'); }
-    },{threshold:.3}).observe(demo);
-  } else demo.classList.add('go');
+      visible=e[0].isIntersecting;
+      if(ecoute||!vsl.classList.contains('muet'))return;
+      if(visible)lire(); else vid.pause();
+    },{threshold:.2}).observe(vsl);
+  }
 
   /* Calculateur */
   var cn=$('#cn'), ct=$('#ct'), cm=$('#cm'), tc;
@@ -836,7 +719,7 @@ footer .src{font-size:13.5px;line-height:1.5;max-width:760px}
   f.addEventListener('input',function(e){var c=e.target.closest('.f');if(c)c.classList.remove('ko')});
   function etape2(){
     var a=bon($('#entreprise')), b=bon($('#courriel'));
-    if(!(a&&b)){($('.f.ko input',e1)||{}).focus&&$('.f.ko input',e1).focus();return}
+    if(!(a&&b)){var k=$('.f.ko input',e1);if(k)k.focus();return}
     e1.hidden=true; e2.hidden=false; f.classList.add('e2'); $('#nom').focus(); suivi('form_etape1',{});
   }
   $('#suite').addEventListener('click',etape2);
