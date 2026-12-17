@@ -874,18 +874,25 @@ footer .par a{display:inline-flex}
       if(c)dn.code=c;
       if(!moderne){erreur('Votre navigateur ne permet pas l\'envoi direct. Envoyez votre demande par courriel : elle est déjà rédigée.',dn);return}
       envoi.disabled=true; envoi.textContent='Envoi en cours';
-      (function tenter(n){
-        poster('/rest/v1/leads',dn,true).then(function(st){
+      /* Si la base refuse la demande, on la renvoie une fois avec les seules cases du formulaire.
+         Si c'est le réseau qui a lâché, on la renvoie telle quelle. Ensuite seulement, le courriel de secours. */
+      var simple={entreprise:dn.entreprise,courriel:dn.courriel,nom:dn.nom,tel:dn.tel,role:dn.role,volume:dn.volume,source:'site',consent:true};
+      (function tenter(n,corps){
+        poster('/rest/v1/leads',corps,true).then(function(st){
           if(st>=200&&st<300){reussi();return}
           throw new Error('refus_'+st);
         }).catch(function(err){
-          var m=String((err&&err.message)||err);
-          if(n<1&&m.indexOf('refus_4')!==0){setTimeout(function(){tenter(n+1)},1200);return}
+          var m=String((err&&err.message)||err), refus=m.indexOf('refus_')===0;
+          if(n<1){
+            if(refus)suivi('form_erreur',{raison:m.slice(0,80),suite:'second essai'});
+            setTimeout(function(){tenter(n+1,refus?simple:corps)},refus?50:1200);return;
+          }
           envoi.disabled=false; envoi.textContent='Réessayer';
           erreur('L\'envoi n\'a pas fonctionné. Réessayez, ou envoyez votre demande par courriel : elle est déjà rédigée.',dn);
           suivi('form_erreur',{raison:m.slice(0,80)});
+          sauver('envoi_echoue',null,true);
         });
-      })(0);
+      })(0,dn);
     });
 
     /* Après l'envoi : comment la personne veut la suite */
