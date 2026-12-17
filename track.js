@@ -24,9 +24,9 @@
   /* Configuration : la seule section à remplir                          */
   /* ------------------------------------------------------------------ */
   // URL du projet Supabase (ex. https://xxxx.supabase.co), sans barre finale.
-  var ENDPOINT = '';
+  var ENDPOINT = 'https://xtsufoarowcpoaxjvoha.supabase.co';
   // Clé publique du projet (publishable ou anon). Elle permet seulement d'insérer.
-  var KEY = '';
+  var KEY = 'sb_publishable_d5M7PzaJITfEUf1SCRbpiA_2MM1XN1P';
 
   if (window.gsqTrack && window.gsqTrack.__gsq) return; // déjà chargé
 
