@@ -1,5 +1,5 @@
 /*!
- * Auto-Soumission QC (un service de Greetix) : mesure d'audience et consentement
+ * Auto-Soumission QC (un service de Focus AI) : mesure d'audience et consentement
  * (loi 25 du Québec). Aucun script externe : les événements vont dans notre
  * propre base (Supabase, région Canada), par l'API REST.
  *
