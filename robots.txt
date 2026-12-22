@@ -1,6 +1,8 @@
 # Auto-Soumission QC : tout le site peut être lu et référencé,
-# y compris par les assistants IA (ChatGPT, Claude, Perplexity, Gemini).
+# y compris par les assistants IA (ChatGPT, Claude, Perplexity, Gemini),
+# sauf les aperçus privés envoyés aux prospects (/apercu/).
 User-agent: *
 Allow: /
+Disallow: /apercu/
 
 Sitemap: https://auto-soumission.ca/sitemap.xml
